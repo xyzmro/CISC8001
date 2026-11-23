@@ -1,0 +1,16 @@
+# Run from this directory:
+# conda env create -f environment-cisc8001.yml
+# conda activate cisc8001
+# python -m pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu128
+# python -m pip install -r requirements-cisc8001.txt
+# python -m pip install --no-deps -e ..
+name: cisc8001
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg>=6,<8
+  - cmake>=3.29,<4
+  - make

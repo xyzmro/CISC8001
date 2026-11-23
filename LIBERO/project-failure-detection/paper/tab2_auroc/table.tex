@@ -1,0 +1,31 @@
+\begin{table*}[tb]
+  \caption{Episode-level failure-prediction AUROC (mean over 3 seeds; 95\% bootstrap CIs
+  in \cref{app:full}) for every (policy, signal, shift) cell. ``Avg.'' averages over the
+  shift families that apply to the policy. Bold marks the best signal per column within
+  each policy block. The ensemble row (Ens.) is trained leave-one-shift-out
+  (\cref{sec:ensemble}). Oracle-shift is the reference detector of \cref{sec:setup}.}
+  \label{tab:auroc}
+  \centering
+  \small
+  \begin{tabular}{llccccc}
+    \toprule
+    Policy & Signal & Layout & Occlusion & Paraphrase & Appearance & Avg. \\
+    \midrule
+    \multirow{7}{*}{DP} & (a) Sample disagreement & 0.84 & 0.65 & n/a & 0.67 & 0.72 \\
+     & (b) Temporal inconsistency & 0.81 & 0.65 & n/a & 0.90 & 0.79 \\
+     & (c) Obs.-embedding density & 0.85 & \textbf{1.00} & n/a & 0.80 & 0.88 \\
+     & (d) Time-cond.\ density & 0.97 & 1.00 & n/a & \textbf{1.00} & 0.99 \\
+     & (e) Multimodal anomaly & \textbf{1.00} & 1.00 & n/a & 1.00 & 1.00 \\
+     & Ens. & 0.93 & 0.90 & n/a & 0.90 & 0.91 \\
+     & Oracle-shift & 1.00 & 1.00 & n/a & 1.00 & 1.00 \\
+    \midrule
+    \multirow{7}{*}{kNN-BC} & (a) Sample disagreement & 0.38 & 0.67 & n/a & 0.52 & 0.52 \\
+     & (b) Temporal inconsistency & 0.53 & 0.50 & n/a & 0.42 & 0.48 \\
+     & (c) Obs.-embedding density & 0.74 & 0.78 & n/a & \textbf{0.89} & 0.80 \\
+     & (d) Time-cond.\ density & \textbf{0.82} & \textbf{0.83} & n/a & 0.88 & 0.85 \\
+     & (e) Multimodal anomaly & 0.68 & 0.67 & n/a & 0.75 & 0.70 \\
+     & Ens. & 0.78 & 0.83 & n/a & 0.89 & 0.83 \\
+     & Oracle-shift & 0.85 & 0.83 & n/a & 0.92 & 0.87 \\
+    \bottomrule
+  \end{tabular}
+\end{table*}

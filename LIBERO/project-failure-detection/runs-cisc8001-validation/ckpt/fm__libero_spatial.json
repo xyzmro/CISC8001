@@ -1,0 +1,21 @@
+{
+  "kind": "fm",
+  "suite": "libero_spatial",
+  "horizon": 8,
+  "action_dim": 7,
+  "cond_dim": 1937,
+  "hidden": 512,
+  "n_blocks": 3,
+  "n_tasks": 1,
+  "task_index": {
+    "0": 0
+  },
+  "max_steps": 200,
+  "encoder": "mobilenet_v3_large",
+  "cond_mode": "vision",
+  "diffusion_steps": 100,
+  "infer_steps": 20,
+  "ode_steps": 10,
+  "epochs": 1,
+  "n_transitions": 182
+}

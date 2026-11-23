@@ -1,0 +1,34 @@
+\begin{table}[tb]
+  \caption{Ablations, reported as AUROC averaged over shifts and suites. Defaults are
+  marked $\dagger$. Rows for the onset definition report median lead time $\Delta$, and
+  rows for the conformal level $\alpha$ report realised FPR$_{\text{nom}}$ / TPR,
+  instead of AUROC.}
+  \label{tab:ablation}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{llc}
+    \toprule
+    Factor & Setting & SmolVLA \\
+    \midrule
+    \multirow{3}{*}{(c) density model} & knn$^\dagger$ & 1.00 \\
+     & gaussian & 0.93 \\
+     & mahalanobis & 0.87 \\
+    \midrule
+    \multirow{3}{*}{(d) time bins $J$} & 1 & 1.00 \\
+     & 5 & 1.00 \\
+     & 10$^\dagger$ & 1.00 \\
+    \midrule
+    \multirow{2}{*}{Aggregation} & max$^\dagger$ & 1.00 \\
+     & mean & 1.00 \\
+    \midrule
+    \multirow{3}{*}{Onset $t^\star$} & last_contact$^\dagger$ & - \\
+     & progress_stall & - \\
+     & fixed_T50 & - \\
+    \midrule
+    \multirow{3}{*}{$\alpha$ (FPR / TPR)} & 0.01 & 0.00 / 0.00 \\
+     & 0.05$^\dagger$ & 0.00 / 0.00 \\
+     & 0.10 & 0.00 / 0.00 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

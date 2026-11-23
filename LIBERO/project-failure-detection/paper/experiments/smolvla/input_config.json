@@ -1,0 +1,8 @@
+{
+  "camera_map": {
+    "observation.images.camera1": "agentview_image",
+    "observation.images.camera2": "robot0_eye_in_hand_image"
+  },
+  "state_mode": "eef_axis_angle",
+  "image_transform": "rotate180"
+}

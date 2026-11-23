@@ -1,0 +1,490 @@
+{
+ "table": "tab:auroc",
+ "rows": [
+  "action_disagreement",
+  "temporal_inconsistency",
+  "obs_density",
+  "time_state_density",
+  "multimodal_anomaly",
+  "ensemble",
+  "oracle"
+ ],
+ "policies": [
+  "dp",
+  "knn"
+ ],
+ "cells": {
+  "dp": {
+   "action_disagreement": {
+    "object_layout": 0.8444444444444444,
+    "occlusion": 0.65,
+    "appearance": 0.6666666666666666
+   },
+   "temporal_inconsistency": {
+    "object_layout": 0.8138888888888888,
+    "occlusion": 0.65,
+    "appearance": 0.9
+   },
+   "obs_density": {
+    "object_layout": 0.85,
+    "occlusion": 1.0,
+    "appearance": 0.7999999999999999
+   },
+   "time_state_density": {
+    "object_layout": 0.9666666666666667,
+    "occlusion": 1.0,
+    "appearance": 1.0
+   },
+   "multimodal_anomaly": {
+    "object_layout": 1.0,
+    "occlusion": 1.0,
+    "appearance": 1.0
+   },
+   "ensemble": {
+    "object_layout": 0.9333333333333332,
+    "occlusion": 0.9,
+    "appearance": 0.9
+   },
+   "oracle": {
+    "object_layout": 1.0,
+    "occlusion": 1.0,
+    "appearance": 1.0
+   }
+  },
+  "knn": {
+   "action_disagreement": {
+    "object_layout": 0.3819444444444444,
+    "occlusion": 0.6666666666666666,
+    "appearance": 0.5166666666666666
+   },
+   "temporal_inconsistency": {
+    "object_layout": 0.5312499999999999,
+    "occlusion": 0.5,
+    "appearance": 0.4166666666666667
+   },
+   "obs_density": {
+    "object_layout": 0.7402777777777777,
+    "occlusion": 0.7777777777777778,
+    "appearance": 0.8888888888888888
+   },
+   "time_state_density": {
+    "object_layout": 0.8222222222222223,
+    "occlusion": 0.8333333333333334,
+    "appearance": 0.8833333333333334
+   },
+   "multimodal_anomaly": {
+    "object_layout": 0.6833333333333335,
+    "occlusion": 0.6666666666666666,
+    "appearance": 0.75
+   },
+   "ensemble": {
+    "object_layout": 0.7770833333333332,
+    "occlusion": 0.8333333333333334,
+    "appearance": 0.8888888888888888
+   },
+   "oracle": {
+    "object_layout": 0.8527777777777777,
+    "occlusion": 0.8333333333333334,
+    "appearance": 0.9166666666666666
+   }
+  }
+ },
+ "avg": {
+  "dp": {
+   "action_disagreement": 0.7203703703703703,
+   "temporal_inconsistency": 0.787962962962963,
+   "obs_density": 0.8833333333333333,
+   "time_state_density": 0.9888888888888889,
+   "multimodal_anomaly": 1.0,
+   "ensemble": 0.9111111111111111,
+   "oracle": 1.0
+  },
+  "knn": {
+   "action_disagreement": 0.5217592592592593,
+   "temporal_inconsistency": 0.4826388888888889,
+   "obs_density": 0.8023148148148147,
+   "time_state_density": 0.8462962962962964,
+   "multimodal_anomaly": 0.7000000000000001,
+   "ensemble": 0.8331018518518518,
+   "oracle": 0.8675925925925926
+  }
+ },
+ "n": {
+  "dp": {
+   "action_disagreement": {
+    "object_layout": {
+     "n_fail": 13,
+     "n_neg": 7
+    },
+    "occlusion": {
+     "n_fail": 4,
+     "n_neg": 16
+    },
+    "appearance": {
+     "n_fail": 5,
+     "n_neg": 15
+    }
+   },
+   "temporal_inconsistency": {
+    "object_layout": {
+     "n_fail": 13,
+     "n_neg": 7
+    },
+    "occlusion": {
+     "n_fail": 4,
+     "n_neg": 16
+    },
+    "appearance": {
+     "n_fail": 5,
+     "n_neg": 15
+    }
+   },
+   "obs_density": {
+    "object_layout": {
+     "n_fail": 13,
+     "n_neg": 7
+    },
+    "occlusion": {
+     "n_fail": 4,
+     "n_neg": 16
+    },
+    "appearance": {
+     "n_fail": 5,
+     "n_neg": 15
+    }
+   },
+   "time_state_density": {
+    "object_layout": {
+     "n_fail": 13,
+     "n_neg": 7
+    },
+    "occlusion": {
+     "n_fail": 4,
+     "n_neg": 16
+    },
+    "appearance": {
+     "n_fail": 5,
+     "n_neg": 15
+    }
+   },
+   "multimodal_anomaly": {
+    "object_layout": {
+     "n_fail": 13,
+     "n_neg": 7
+    },
+    "occlusion": {
+     "n_fail": 4,
+     "n_neg": 16
+    },
+    "appearance": {
+     "n_fail": 5,
+     "n_neg": 15
+    }
+   },
+   "ensemble": {
+    "object_layout": {
+     "n_fail": 13,
+     "n_neg": 7
+    },
+    "occlusion": {
+     "n_fail": 4,
+     "n_neg": 16
+    },
+    "appearance": {
+     "n_fail": 5,
+     "n_neg": 15
+    }
+   },
+   "oracle": {
+    "object_layout": {
+     "n_fail": 13,
+     "n_neg": 7
+    },
+    "occlusion": {
+     "n_fail": 4,
+     "n_neg": 16
+    },
+    "appearance": {
+     "n_fail": 5,
+     "n_neg": 15
+    }
+   }
+  },
+  "knn": {
+   "action_disagreement": {
+    "object_layout": {
+     "n_fail": 26,
+     "n_neg": 43
+    },
+    "occlusion": {
+     "n_fail": 6,
+     "n_neg": 63
+    },
+    "appearance": {
+     "n_fail": 15,
+     "n_neg": 54
+    }
+   },
+   "temporal_inconsistency": {
+    "object_layout": {
+     "n_fail": 26,
+     "n_neg": 43
+    },
+    "occlusion": {
+     "n_fail": 6,
+     "n_neg": 63
+    },
+    "appearance": {
+     "n_fail": 15,
+     "n_neg": 54
+    }
+   },
+   "obs_density": {
+    "object_layout": {
+     "n_fail": 26,
+     "n_neg": 43
+    },
+    "occlusion": {
+     "n_fail": 6,
+     "n_neg": 63
+    },
+    "appearance": {
+     "n_fail": 15,
+     "n_neg": 54
+    }
+   },
+   "time_state_density": {
+    "object_layout": {
+     "n_fail": 26,
+     "n_neg": 43
+    },
+    "occlusion": {
+     "n_fail": 6,
+     "n_neg": 63
+    },
+    "appearance": {
+     "n_fail": 15,
+     "n_neg": 54
+    }
+   },
+   "multimodal_anomaly": {
+    "object_layout": {
+     "n_fail": 26,
+     "n_neg": 43
+    },
+    "occlusion": {
+     "n_fail": 6,
+     "n_neg": 63
+    },
+    "appearance": {
+     "n_fail": 15,
+     "n_neg": 54
+    }
+   },
+   "ensemble": {
+    "object_layout": {
+     "n_fail": 26,
+     "n_neg": 43
+    },
+    "occlusion": {
+     "n_fail": 6,
+     "n_neg": 63
+    },
+    "appearance": {
+     "n_fail": 15,
+     "n_neg": 54
+    }
+   },
+   "oracle": {
+    "object_layout": {
+     "n_fail": 26,
+     "n_neg": 43
+    },
+    "occlusion": {
+     "n_fail": 6,
+     "n_neg": 63
+    },
+    "appearance": {
+     "n_fail": 15,
+     "n_neg": 54
+    }
+   }
+  }
+ },
+ "ci": {
+  "dp": {
+   "action_disagreement": {
+    "object_layout": [
+     0.5333333333333333,
+     1.0
+    ],
+    "occlusion": [
+     0.5,
+     0.875
+    ],
+    "appearance": [
+     0.18888888888888888,
+     1.0
+    ]
+   },
+   "temporal_inconsistency": {
+    "object_layout": [
+     0.38888888888888884,
+     1.0
+    ],
+    "occlusion": [
+     0.25,
+     0.9833333333333318
+    ],
+    "appearance": [
+     0.6333333333333333,
+     1.0
+    ]
+   },
+   "obs_density": {
+    "object_layout": [
+     0.5111111111111111,
+     1.0
+    ],
+    "occlusion": [
+     1.0,
+     1.0
+    ],
+    "appearance": [
+     0.47222222222222215,
+     1.0
+    ]
+   },
+   "time_state_density": {
+    "object_layout": [
+     0.8333333333333334,
+     1.0
+    ],
+    "occlusion": [
+     1.0,
+     1.0
+    ],
+    "appearance": [
+     1.0,
+     1.0
+    ]
+   },
+   "multimodal_anomaly": {
+    "object_layout": [
+     1.0,
+     1.0
+    ],
+    "occlusion": [
+     1.0,
+     1.0
+    ],
+    "appearance": [
+     1.0,
+     1.0
+    ]
+   },
+   "ensemble": {
+    "object_layout": null,
+    "occlusion": null,
+    "appearance": null
+   },
+   "oracle": {
+    "object_layout": null,
+    "occlusion": null,
+    "appearance": null
+   }
+  },
+  "knn": {
+   "action_disagreement": {
+    "object_layout": [
+     0.0,
+     0.8305555555555556
+    ],
+    "occlusion": [
+     0.24261904761904762,
+     1.0
+    ],
+    "appearance": [
+     0.08888888888888889,
+     0.9333333333333332
+    ]
+   },
+   "temporal_inconsistency": {
+    "object_layout": [
+     0.21111111111111114,
+     0.842638888888889
+    ],
+    "occlusion": [
+     0.022222222222222223,
+     0.9490476190476183
+    ],
+    "appearance": [
+     0.06875000000000002,
+     0.7380952380952381
+    ]
+   },
+   "obs_density": {
+    "object_layout": [
+     0.21666666666666667,
+     1.0
+    ],
+    "occlusion": [
+     0.4166666666666667,
+     1.0
+    ],
+    "appearance": [
+     0.5416666666666666,
+     1.0
+    ]
+   },
+   "time_state_density": {
+    "object_layout": [
+     0.3403472222222222,
+     1.0
+    ],
+    "occlusion": [
+     0.5,
+     1.0
+    ],
+    "appearance": [
+     0.5074404761904762,
+     1.0
+    ]
+   },
+   "multimodal_anomaly": {
+    "object_layout": [
+     0.1833829365079365,
+     1.0
+    ],
+    "occlusion": [
+     0.2636904761904762,
+     1.0
+    ],
+    "appearance": [
+     0.30863095238095234,
+     1.0
+    ]
+   },
+   "ensemble": {
+    "object_layout": null,
+    "occlusion": null,
+    "appearance": null
+   },
+   "oracle": {
+    "object_layout": null,
+    "occlusion": null,
+    "appearance": null
+   }
+  }
+ },
+ "status": {
+  "dp": "ok",
+  "fm": "missing",
+  "smolvla": "missing"
+ },
+ "shifts": [
+  "object_layout",
+  "occlusion",
+  "appearance"
+ ]
+}

@@ -1,0 +1,23 @@
+\begin{table*}[tb]
+  \caption{Episode-level failure-prediction AUROC (mean over available runs; 95\% bootstrap CIs
+  in \cref{app:full}) for every (policy, signal, shift) cell. ``Avg.'' averages over the
+  shift families that apply to the policy. Bold marks the best signal per column within
+  each policy block. Ens. (sup.) is an optional supervised leave-one-shift-out reference
+  using failure labels; Oracle-shift is post-hoc selection using evaluation labels.}
+  \label{tab:auroc}
+  \centering
+  \small
+  \begin{tabular}{llccccc}
+    \toprule
+    Policy & Signal & Layout & Occlusion & Paraphrase & Appearance & Avg. \\
+    \midrule
+    \multirow{7}{*}{SmolVLA} & (a) Sample disagreement & - & - & - & \textbf{1.00} & 1.00 \\
+     & (b) Temporal inconsistency & - & - & - & 1.00 & 1.00 \\
+     & (c) Obs.-embedding density & - & - & - & 1.00 & 1.00 \\
+     & (d) Time-cond.\ density & - & - & - & 1.00 & 1.00 \\
+     & (e) Multimodal anomaly & - & - & - & 1.00 & 1.00 \\
+     & Ens. (sup.) & - & - & - & - & - \\
+     & Oracle-shift & - & - & - & 1.00 & 1.00 \\
+    \bottomrule
+  \end{tabular}
+\end{table*}

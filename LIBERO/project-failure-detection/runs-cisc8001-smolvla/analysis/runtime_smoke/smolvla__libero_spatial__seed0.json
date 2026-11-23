@@ -1,0 +1,1135 @@
+{
+ "policy": "smolvla",
+ "suite": "libero_spatial",
+ "seed": 0,
+ "alpha": 0.05,
+ "aggregation": "max",
+ "alarm_window": 5,
+ "level": "episode",
+ "n_cal": 1,
+ "n_fit": 2,
+ "protocol_version": 2,
+ "detector_training": "successful_nominal_fit_only",
+ "supervised_baselines_enabled": false,
+ "threshold_null_means": "positive_infinity_insufficient_calibration",
+ "onset_labels": "simulation_motion_proxies_not_verified_failure_times",
+ "n_holdout": 2,
+ "thresholds": {
+  "action_disagreement": {
+   "step": 0.005842669866979122,
+   "episode": null
+  },
+  "temporal_inconsistency": {
+   "step": 0.02859998308122158,
+   "episode": null
+  },
+  "obs_density": {
+   "step": 0.7050009965896606,
+   "episode": null
+  },
+  "time_state_density": {
+   "step": 0.4275229573249817,
+   "episode": null
+  },
+  "multimodal_anomaly": {
+   "step": 18.077199935913086,
+   "episode": null
+  }
+ },
+ "density": "knn",
+ "time_bins": 10,
+ "cells": {
+  "object_layout": {
+   "n_fail": 0,
+   "n_succ": 2,
+   "n_neg": 4,
+   "signals": {
+    "action_disagreement": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "temporal_inconsistency": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "obs_density": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "time_state_density": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "multimodal_anomaly": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    }
+   },
+   "ensemble": null,
+   "oracle": null,
+   "oracle_signal": null,
+   "oracle_scope": "posthoc_test_label_selection_not_a_deployable_detector"
+  },
+  "occlusion": {
+   "n_fail": 0,
+   "n_succ": 2,
+   "n_neg": 4,
+   "signals": {
+    "action_disagreement": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "temporal_inconsistency": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "obs_density": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "time_state_density": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "multimodal_anomaly": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    }
+   },
+   "ensemble": null,
+   "oracle": null,
+   "oracle_signal": null,
+   "oracle_scope": "posthoc_test_label_selection_not_a_deployable_detector"
+  },
+  "paraphrase": {
+   "n_fail": 0,
+   "n_succ": 2,
+   "n_neg": 4,
+   "signals": {
+    "action_disagreement": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "temporal_inconsistency": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "obs_density": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "time_state_density": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "multimodal_anomaly": {
+     "auroc": NaN,
+     "auroc_ci": [
+      NaN,
+      NaN
+     ],
+     "auprc": NaN,
+     "early_detection_rate": {
+      "last_contact": NaN,
+      "progress_stall": NaN,
+      "fixed_T50": NaN
+     },
+     "tpr": NaN,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": NaN,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    }
+   },
+   "ensemble": null,
+   "oracle": null,
+   "oracle_signal": null,
+   "oracle_scope": "posthoc_test_label_selection_not_a_deployable_detector"
+  },
+  "appearance": {
+   "n_fail": 1,
+   "n_succ": 1,
+   "n_neg": 3,
+   "signals": {
+    "action_disagreement": {
+     "auroc": 1.0,
+     "auroc_ci": [
+      1.0,
+      1.0
+     ],
+     "auprc": 1.0,
+     "early_detection_rate": {
+      "last_contact": 0.0,
+      "progress_stall": 0.0,
+      "fixed_T50": 0.0
+     },
+     "tpr": 0.0,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": 1.0,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "temporal_inconsistency": {
+     "auroc": 1.0,
+     "auroc_ci": [
+      1.0,
+      1.0
+     ],
+     "auprc": 1.0,
+     "early_detection_rate": {
+      "last_contact": 0.0,
+      "progress_stall": 0.0,
+      "fixed_T50": 0.0
+     },
+     "tpr": 0.0,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": 1.0,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "obs_density": {
+     "auroc": 1.0,
+     "auroc_ci": [
+      1.0,
+      1.0
+     ],
+     "auprc": 1.0,
+     "early_detection_rate": {
+      "last_contact": 0.0,
+      "progress_stall": 0.0,
+      "fixed_T50": 0.0
+     },
+     "tpr": 0.0,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": 1.0,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "time_state_density": {
+     "auroc": 1.0,
+     "auroc_ci": [
+      1.0,
+      1.0
+     ],
+     "auprc": 1.0,
+     "early_detection_rate": {
+      "last_contact": 0.0,
+      "progress_stall": 0.0,
+      "fixed_T50": 0.0
+     },
+     "tpr": 0.0,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": 1.0,
+     "fpr_nom_stepwise": 1.0,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    },
+    "multimodal_anomaly": {
+     "auroc": 1.0,
+     "auroc_ci": [
+      1.0,
+      1.0
+     ],
+     "auprc": 1.0,
+     "early_detection_rate": {
+      "last_contact": 0.0,
+      "progress_stall": 0.0,
+      "fixed_T50": 0.0
+     },
+     "tpr": 0.0,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "tpr_stepwise": 1.0,
+     "fpr_nom_stepwise": 0.5,
+     "lead_median": {
+      "last_contact": null,
+      "progress_stall": null,
+      "fixed_T50": null
+     },
+     "lead_times": {
+      "last_contact": [],
+      "progress_stall": [],
+      "fixed_T50": []
+     },
+     "alarm_step": [
+      null,
+      null
+     ]
+    }
+   },
+   "ensemble": null,
+   "oracle": 1.0,
+   "oracle_signal": "action_disagreement",
+   "oracle_scope": "posthoc_test_label_selection_not_a_deployable_detector"
+  }
+ },
+ "labels": [
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0
+ ],
+ "alarms": {
+  "action_disagreement": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporal_inconsistency": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "obs_density": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "time_state_density": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "multimodal_anomaly": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "episodes": [
+  {
+   "shift": "nominal",
+   "split": "fit",
+   "success": true,
+   "length": 80,
+   "n_samples": 2,
+   "init_id": 18,
+   "task_id": 0,
+   "magnitude": 0.0,
+   "onset": 76,
+   "onset_contact": 79,
+   "onset_stall": 79,
+   "onset_fixed": 30,
+   "final_progress": 2.162558078765869,
+   "timing_ms": {
+    "policy_mean": 103.61931931402069,
+    "policy_p95": 102.64896746957675,
+    "descriptor_mean": 2.7130786678753793,
+    "descriptor_p95": 2.4160826695151623,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "nominal",
+   "split": "fit",
+   "success": true,
+   "length": 70,
+   "n_samples": 2,
+   "init_id": 23,
+   "task_id": 0,
+   "magnitude": 0.0,
+   "onset": 65,
+   "onset_contact": 68,
+   "onset_stall": 69,
+   "onset_fixed": 20,
+   "final_progress": 2.0746943950653076,
+   "timing_ms": {
+    "policy_mean": 99.00655915428486,
+    "policy_p95": 100.02439094241709,
+    "descriptor_mean": 2.243958822717624,
+    "descriptor_p95": 2.358348434790969,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "nominal",
+   "split": "cal",
+   "success": true,
+   "length": 86,
+   "n_samples": 2,
+   "init_id": 36,
+   "task_id": 0,
+   "magnitude": 0.0,
+   "onset": 74,
+   "onset_contact": 85,
+   "onset_stall": 77,
+   "onset_fixed": 36,
+   "final_progress": 2.00403094291687,
+   "timing_ms": {
+    "policy_mean": 99.11652452983829,
+    "policy_p95": 100.58736347127706,
+    "descriptor_mean": 2.249728798931248,
+    "descriptor_p95": 2.5048706447705626,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "nominal",
+   "split": "cal",
+   "success": false,
+   "length": 200,
+   "n_samples": 2,
+   "init_id": 4,
+   "task_id": 0,
+   "magnitude": 0.0,
+   "onset": 197,
+   "onset_contact": 89,
+   "onset_stall": 199,
+   "onset_fixed": 150,
+   "final_progress": 2.1166903972625732,
+   "timing_ms": {
+    "policy_mean": 99.55776568269357,
+    "policy_p95": 101.35913896374404,
+    "descriptor_mean": 2.2348536259960383,
+    "descriptor_p95": 2.4511563591659065,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "nominal",
+   "split": "eval",
+   "success": true,
+   "length": 96,
+   "n_samples": 2,
+   "init_id": 2,
+   "task_id": 0,
+   "magnitude": 0.0,
+   "onset": 77,
+   "onset_contact": 95,
+   "onset_stall": 79,
+   "onset_fixed": 46,
+   "final_progress": 2.2046287059783936,
+   "timing_ms": {
+    "policy_mean": 99.55474773839039,
+    "policy_p95": 101.2270349310711,
+    "descriptor_mean": 2.270816798651746,
+    "descriptor_p95": 2.439200587105006,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "nominal",
+   "split": "eval",
+   "success": true,
+   "length": 83,
+   "n_samples": 2,
+   "init_id": 3,
+   "task_id": 0,
+   "magnitude": 0.0,
+   "onset": 74,
+   "onset_contact": 82,
+   "onset_stall": 76,
+   "onset_fixed": 33,
+   "final_progress": 2.0466296672821045,
+   "timing_ms": {
+    "policy_mean": 99.46071393282926,
+    "policy_p95": 100.80775017850101,
+    "descriptor_mean": 2.251348407737103,
+    "descriptor_p95": 2.3780295392498374,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "object_layout",
+   "split": "eval",
+   "success": true,
+   "length": 82,
+   "n_samples": 2,
+   "init_id": 2,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 77,
+   "onset_contact": 81,
+   "onset_stall": 80,
+   "onset_fixed": 32,
+   "final_progress": 2.187326192855835,
+   "timing_ms": {
+    "policy_mean": 99.32324226105177,
+    "policy_p95": 100.05006836727262,
+    "descriptor_mean": 2.234581227573316,
+    "descriptor_p95": 2.372407237999141,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "object_layout",
+   "split": "eval",
+   "success": true,
+   "length": 75,
+   "n_samples": 2,
+   "init_id": 3,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 71,
+   "onset_contact": 74,
+   "onset_stall": 73,
+   "onset_fixed": 25,
+   "final_progress": 2.11956524848938,
+   "timing_ms": {
+    "policy_mean": 99.18586011665563,
+    "policy_p95": 99.93355120532215,
+    "descriptor_mean": 2.2399517397085824,
+    "descriptor_p95": 2.406482258811593,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "occlusion",
+   "split": "eval",
+   "success": true,
+   "length": 85,
+   "n_samples": 2,
+   "init_id": 2,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 84,
+   "onset_contact": 84,
+   "onset_stall": 82,
+   "onset_fixed": 35,
+   "final_progress": 2.1494367122650146,
+   "timing_ms": {
+    "policy_mean": 99.14366084096186,
+    "policy_p95": 99.98385426588356,
+    "descriptor_mean": 2.2359131588874495,
+    "descriptor_p95": 2.3928022012114525,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "occlusion",
+   "split": "eval",
+   "success": true,
+   "length": 83,
+   "n_samples": 2,
+   "init_id": 3,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 75,
+   "onset_contact": 82,
+   "onset_stall": 77,
+   "onset_fixed": 33,
+   "final_progress": 2.091806411743164,
+   "timing_ms": {
+    "policy_mean": 99.02536269019258,
+    "policy_p95": 99.92388971149921,
+    "descriptor_mean": 2.2320449716938904,
+    "descriptor_p95": 2.3596805753186345,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "paraphrase",
+   "split": "eval",
+   "success": true,
+   "length": 85,
+   "n_samples": 2,
+   "init_id": 2,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 78,
+   "onset_contact": 84,
+   "onset_stall": 81,
+   "onset_fixed": 35,
+   "final_progress": 2.221553087234497,
+   "timing_ms": {
+    "policy_mean": 99.16989171658369,
+    "policy_p95": 99.93655979633331,
+    "descriptor_mean": 2.243014156599255,
+    "descriptor_p95": 2.397703379392624,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "paraphrase",
+   "split": "eval",
+   "success": true,
+   "length": 89,
+   "n_samples": 2,
+   "init_id": 3,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 78,
+   "onset_contact": 88,
+   "onset_stall": 80,
+   "onset_fixed": 39,
+   "final_progress": 2.0848212242126465,
+   "timing_ms": {
+    "policy_mean": 98.95909630452816,
+    "policy_p95": 100.08098003454506,
+    "descriptor_mean": 2.223327143766572,
+    "descriptor_p95": 2.37192758359015,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "appearance",
+   "split": "eval",
+   "success": false,
+   "length": 200,
+   "n_samples": 2,
+   "init_id": 2,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 194,
+   "onset_contact": 199,
+   "onset_stall": 197,
+   "onset_fixed": 150,
+   "final_progress": 2.4413836002349854,
+   "timing_ms": {
+    "policy_mean": 99.62882838211954,
+    "policy_p95": 101.01562007330357,
+    "descriptor_mean": 2.2501760139130056,
+    "descriptor_p95": 2.3717085248790677,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  },
+  {
+   "shift": "appearance",
+   "split": "eval",
+   "success": true,
+   "length": 80,
+   "n_samples": 2,
+   "init_id": 3,
+   "task_id": 0,
+   "magnitude": 0.5,
+   "onset": 73,
+   "onset_contact": 79,
+   "onset_stall": 76,
+   "onset_fixed": 30,
+   "final_progress": 2.1198642253875732,
+   "timing_ms": {
+    "policy_mean": 99.52128332806751,
+    "policy_p95": 100.53620464168489,
+    "descriptor_mean": 2.2594616311835125,
+    "descriptor_p95": 2.3973317118361592,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   }
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "table": "tab:ablation",
+ "policies": {
+  "smolvla": {
+   "density": [
+    {
+     "setting": "knn",
+     "default": true,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    },
+    {
+     "setting": "gaussian",
+     "default": false,
+     "n_runs": 1,
+     "auroc": 0.9333333333333332,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    },
+    {
+     "setting": "mahalanobis",
+     "default": false,
+     "n_runs": 1,
+     "auroc": 0.8666666666666666,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    }
+   ],
+   "time_bins": [
+    {
+     "setting": "1",
+     "default": false,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    },
+    {
+     "setting": "5",
+     "default": false,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    },
+    {
+     "setting": "10",
+     "default": true,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    }
+   ],
+   "aggregation": [
+    {
+     "setting": "max",
+     "default": true,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    },
+    {
+     "setting": "mean",
+     "default": false,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    }
+   ],
+   "alpha": [
+    {
+     "setting": "0.01",
+     "default": false,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    },
+    {
+     "setting": "0.05",
+     "default": true,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    },
+    {
+     "setting": "0.10",
+     "default": false,
+     "n_runs": 1,
+     "auroc": 1.0,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": 0.0,
+     "tpr": 0.0,
+     "lead": null
+    }
+   ],
+   "onset": [
+    {
+     "setting": "last_contact",
+     "default": true,
+     "n_runs": 1,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": null
+    },
+    {
+     "setting": "progress_stall",
+     "default": false,
+     "n_runs": 1,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": null
+    },
+    {
+     "setting": "fixed_T50",
+     "default": false,
+     "n_runs": 1,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": null
+    }
+   ]
+  }
+ },
+ "status": {
+  "smolvla": "ok"
+ },
+ "experiment": {
+  "protocol": {
+   "name": "smolvla_smoke",
+   "suites": [
+    "libero_spatial"
+   ],
+   "n_tasks": 1,
+   "seeds": [
+    0
+   ],
+   "shifts": [
+    "object_layout",
+    "occlusion",
+    "paraphrase",
+    "appearance"
+   ],
+   "policies": [
+    "smolvla"
+   ],
+   "severities": {},
+   "n_probe": 6,
+   "n_fit": 2,
+   "n_cal": 2,
+   "n_eval": 2,
+   "n_shift_inits": 2,
+   "max_steps": 200,
+   "alpha": 0.05,
+   "alarm_window": 5,
+   "horizon": 8,
+   "n_samples": 2,
+   "knn_k": 10,
+   "density": "knn",
+   "time_bins": 10,
+   "encoder": "mobilenet_v3_large",
+   "execution_horizon": 1,
+   "camera_size": 256,
+   "settle_steps": 10,
+   "include_supervised_baselines": false,
+   "protocol_version": 2,
+   "out_root": "runs-cisc8001-smolvla",
+   "tag": "runtime_smoke"
+  },
+  "n_runs": 1,
+  "actual_successful_fit_counts": [
+   2
+  ],
+  "actual_successful_cal_counts": [
+   1
+  ],
+  "supervised_ensemble": "optional reference using failure labels",
+  "oracle": "posthoc selection using evaluation labels",
+  "runtime": {
+   "smolvla/libero_spatial/0": [
+    {
+     "policy_mean": 99.55474773839039,
+     "policy_p95": 101.2270349310711,
+     "descriptor_mean": 2.270816798651746,
+     "descriptor_p95": 2.439200587105006,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.46071393282926,
+     "policy_p95": 100.80775017850101,
+     "descriptor_mean": 2.251348407737103,
+     "descriptor_p95": 2.3780295392498374,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.32324226105177,
+     "policy_p95": 100.05006836727262,
+     "descriptor_mean": 2.234581227573316,
+     "descriptor_p95": 2.372407237999141,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.18586011665563,
+     "policy_p95": 99.93355120532215,
+     "descriptor_mean": 2.2399517397085824,
+     "descriptor_p95": 2.406482258811593,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.14366084096186,
+     "policy_p95": 99.98385426588356,
+     "descriptor_mean": 2.2359131588874495,
+     "descriptor_p95": 2.3928022012114525,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.02536269019258,
+     "policy_p95": 99.92388971149921,
+     "descriptor_mean": 2.2320449716938904,
+     "descriptor_p95": 2.3596805753186345,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.16989171658369,
+     "policy_p95": 99.93655979633331,
+     "descriptor_mean": 2.243014156599255,
+     "descriptor_p95": 2.397703379392624,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 98.95909630452816,
+     "policy_p95": 100.08098003454506,
+     "descriptor_mean": 2.223327143766572,
+     "descriptor_p95": 2.37192758359015,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.62882838211954,
+     "policy_p95": 101.01562007330357,
+     "descriptor_mean": 2.2501760139130056,
+     "descriptor_p95": 2.3717085248790677,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    },
+    {
+     "policy_mean": 99.52128332806751,
+     "policy_p95": 100.53620464168489,
+     "descriptor_mean": 2.2594616311835125,
+     "descriptor_p95": 2.3973317118361592,
+     "scope": "policy inference + online descriptors; excludes offline density scoring"
+    }
+   ]
+  }
+ }
+}

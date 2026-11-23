@@ -1,0 +1,107 @@
+{
+  "status": "prerequisites_present_not_runtime_validated",
+  "python": "/home/adventure/anaconda3/envs/cisc8001/bin/python",
+  "device": "cuda:0",
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "mujoco": "3.2.3",
+    "robosuite": "1.4.0",
+    "h5py": "3.16.0",
+    "bddl": "1.0.1",
+    "gym": "0.25.2",
+    "easydict": "1.14",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.10.9",
+    "lerobot": "0.4.3",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.35.3",
+    "safetensors": "0.8.0"
+  },
+  "errors": [],
+  "plan": {
+    "status": "planned_not_executed",
+    "protocol": {
+      "name": "smolvla_smoke",
+      "suites": [
+        "libero_spatial"
+      ],
+      "n_tasks": 1,
+      "seeds": [
+        0
+      ],
+      "shifts": [
+        "object_layout",
+        "occlusion",
+        "paraphrase",
+        "appearance"
+      ],
+      "policies": [
+        "smolvla"
+      ],
+      "severities": {},
+      "n_probe": 6,
+      "n_fit": 2,
+      "n_cal": 2,
+      "n_eval": 2,
+      "n_shift_inits": 2,
+      "max_steps": 200,
+      "alpha": 0.05,
+      "alarm_window": 5,
+      "horizon": 8,
+      "n_samples": 2,
+      "knn_k": 10,
+      "density": "knn",
+      "time_bins": 10,
+      "encoder": "mobilenet_v3_large",
+      "execution_horizon": 1,
+      "camera_size": 256,
+      "settle_steps": 10,
+      "include_supervised_baselines": false,
+      "protocol_version": 2,
+      "out_root": "runs-cisc8001-smolvla",
+      "tag": "runtime_smoke"
+    },
+    "tasks": {
+      "libero_spatial": [
+        0
+      ]
+    },
+    "policy_shift_matrix": {
+      "smolvla": [
+        "object_layout",
+        "occlusion",
+        "paraphrase",
+        "appearance"
+      ]
+    },
+    "smolvla": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "inputs": {
+        "camera_map": {
+          "observation.images.camera1": "agentview_image",
+          "observation.images.camera2": "robot0_eye_in_hand_image"
+        },
+        "state_mode": "eef_axis_angle",
+        "image_transform": "rotate180"
+      },
+      "reference_api": "lerobot==0.4.3",
+      "model_url": "https://huggingface.co/lerobot/smolvla_libero"
+    },
+    "detectors": {
+      "fit": "successful nominal fit split",
+      "calibrate": "successful nominal cal split",
+      "test": "held-out initial states, nominal and shifted",
+      "supervised_ensemble": false
+    },
+    "notes": [
+      "SmolVLA uses a flow-matching action expert; VLA and FM are not disjoint categories.",
+      "Budgets count attempts per task; report actual successful calibration counts.",
+      "At alpha=0.05 fewer than 19 calibration episodes gives an infinite threshold.",
+      "Motion-based failure onset is a proxy; episode AUROC alone does not establish early warning.",
+      "Published SmolVLA and reduced-scale DP/FM differ in pretraining and capacity."
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+# Unified Python 3.10 runtime for the failure-detection project and local LIBERO.
+# Install the CUDA wheels first as documented in environment-cisc8001.yml.
+-r requirements-smolvla.txt
+torch==2.7.1
+torchvision==0.22.1
+# TorchCodec's native extension must match PyTorch 2.7.
+torchcodec==0.4.0
+cmake>=3.29,<4
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+# robosuite declares the GUI distribution; keep its shared cv2 files in sync.
+opencv-python==4.12.0.88
+hydra-core==1.3.2
+robomimic==0.2.0
+thop==0.1.1.post2209072238
+future>=0.18.2,<2
+pytest>=8,<9

@@ -1,0 +1,78 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+python=3.8.13
+torch=1.11.0+cu113 cuda=True n=1
+
+=== dataset locations ===
+/home/yc27979/xym/CISC8001/LIBERO/libero/datasets
+    exists=True flat=0 nested=0
+/home/yc27979/xym/CISC8001/LIBERO/datasets
+    exists=True flat=0 nested=30
+
+=== demo hdf5 structure ===
+{
+  "actions": [
+    98,
+    7
+  ],
+  "states": [
+    98,
+    92
+  ],
+  "rewards": [
+    98
+  ],
+  "dones": [
+    98
+  ],
+  "obs": {
+    "agentview_rgb": [
+      98,
+      128,
+      128,
+      3
+    ],
+    "ee_ori": [
+      98,
+      3
+    ],
+    "ee_pos": [
+      98,
+      3
+    ],
+    "ee_states": [
+      98,
+      6
+    ],
+    "eye_in_hand_rgb": [
+      98,
+      128,
+      128,
+      3
+    ],
+    "gripper_states": [
+      98,
+      2
+    ],
+    "joint_states": [
+      98,
+      7
+    ]
+  }
+}
+n_demos=50 keys=['actions', 'dones', 'obs', 'rewards', 'robot_states', 'states']
+
+=== OffScreenRenderEnv ===
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+cameras: ['frontview', 'birdview', 'agentview', 'sideview', 'galleryview', 'robot0_robotview', 'robot0_eye_in_hand']
+action_dim: 7  n_joints: 18
+obs keys: ['agentview_image', 'akita_black_bowl_1_pos', 'akita_black_bowl_1_quat', 'akita_black_bowl_1_to_robot0_eef_pos', 'akita_black_bowl_1_to_robot0_eef_quat', 'akita_black_bowl_2_pos', 'akita_black_bowl_2_quat', 'akita_black_bowl_2_to_robot0_eef_pos', 'akita_black_bowl_2_to_robot0_eef_quat', 'cookies_1_pos', 'cookies_1_quat', 'cookies_1_to_robot0_eef_pos', 'cookies_1_to_robot0_eef_quat', 'glazed_rim_porcelain_ramekin_1_pos', 'glazed_rim_porcelain_ramekin_1_quat', 'glazed_rim_porcelain_ramekin_1_to_robot0_eef_pos', 'glazed_rim_porcelain_ramekin_1_to_robot0_eef_quat', 'object-state', 'plate_1_pos', 'plate_1_quat', 'plate_1_to_robot0_eef_pos', 'plate_1_to_robot0_eef_quat', 'robot0_eef_pos', 'robot0_eef_quat', 'robot0_eye_in_hand_image', 'robot0_gripper_qpos', 'robot0_gripper_qvel', 'robot0_joint_pos', 'robot0_joint_pos_cos', 'robot0_joint_pos_sin', 'robot0_joint_vel', 'robot0_proprio-state']
+replay rewards: [0.0, 0.0, 0.0, 0.0, 0.0]  success_now=False
+[ok] wrote probe artifacts to /home/yc27979/xym/CISC8001/LIBERO/project-failure-detection/results/probe
+
+=== offline weights (informational) ===
+/home/yc27979/.cache/torch/hub/checkpoints: ['checkpoint_liberty_with_aug.pth', 'deit_small_distilled_patch16_224-649709d9.pth', 'dinov2_vitl14_pretrain.pth', 'dla34-ba72cf86.pth', 'fasterrcnn_mobilenet_v3_large_320_fpn-907ea3f9.pth', 'fasterrcnn_mobilenet_v3_large_fpn-fb6a3cc7.pth', 'fasterrcnn_resnet50_fpn_coco-258fb6c6.pth', 'mobilenet_v3_large-8738ca79.pth', 'resnet101-63fe2227.pth', 'resnet50-0676ba61.pth', 'rtmdet-ins_s_8xb32-300e_coco_20221121_212604-fdc5d7ec.pth', 'vgg16-397923af.pth']
+/home/yc27979/.cache/huggingface/hub: ['.locks', 'datasets--yifengzhu-hf--LIBERO-datasets', 'models--liuhaotian--llava-v1.5-7b', 'models--openai--clip-vit-large-patch14-336', 'models--timm--convnext_base.fb_in22k_ft_in1k_384', 'spaces--bethecloud--storj_theme', 'version.txt']
+/home/yc27979/xym/CISC8001/LIBERO/bert: (missing)
+/home/yc27979/xym/CISC8001/LIBERO/clip: (missing)

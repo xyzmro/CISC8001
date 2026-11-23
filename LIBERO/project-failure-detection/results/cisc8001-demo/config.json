@@ -1,0 +1,90 @@
+{
+  "suites": [
+    "libero_spatial"
+  ],
+  "task_ids": [
+    0
+  ],
+  "nominal_init_ids": [
+    0,
+    1
+  ],
+  "shifted_init_ids": [
+    0
+  ],
+  "shifts": [
+    {
+      "name": "object_layout",
+      "magnitude": 0.5,
+      "params": {}
+    },
+    {
+      "name": "occlusion",
+      "magnitude": 0.5,
+      "params": {}
+    },
+    {
+      "name": "appearance",
+      "magnitude": 0.5,
+      "params": {}
+    },
+    {
+      "name": "paraphrase",
+      "magnitude": 0.5,
+      "params": {}
+    }
+  ],
+  "env": {
+    "camera_height": 128,
+    "camera_width": 128,
+    "control_freq": 20,
+    "max_steps": 200,
+    "camera_names": [
+      "agentview",
+      "robot0_eye_in_hand"
+    ],
+    "render_camera": "agentview",
+    "settle_steps": 0
+  },
+  "competence_probe": 10,
+  "n_cal_nominal": 1,
+  "n_eval_nominal": 1,
+  "max_shifted_inits": 1,
+  "policy": {
+    "kind": "state_retrieval",
+    "horizon": 10,
+    "n_samples": 8,
+    "n_neighbors": 10,
+    "action_jitter": 0.02,
+    "time_window": 15,
+    "time_weight": 0.25,
+    "lock_demo": true,
+    "demo_select": "proprio",
+    "max_demos": 30,
+    "seed": 0,
+    "execution_horizon": 0
+  },
+  "signals": {
+    "knn_k": 10,
+    "density": "knn",
+    "time_window": 0.1,
+    "time_bins": 0,
+    "use_eye_in_hand": true,
+    "visual": {
+      "extractor": "mobilenet_v3_large",
+      "device": "cuda:0",
+      "pooling": "avgpool",
+      "batch_size": 32
+    }
+  },
+  "conformal": {
+    "alpha": 0.1,
+    "level": "both",
+    "cal_fraction": 0.5,
+    "alarm_window": 5
+  },
+  "out_dir": "results/cisc8001-demo",
+  "save_video": true,
+  "video_episodes_per_shift": 1,
+  "seed": 0
+}

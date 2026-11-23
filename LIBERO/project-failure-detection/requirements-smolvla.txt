@@ -1,0 +1,13 @@
+# Separate Python 3.10-3.12 environment. Do not mix with LIBERO's legacy torch 1.x requirements.
+lerobot[smolvla]==0.4.3
+# LeRobot 0.4.3's rerun-sdk dependency requires NumPy 2.
+numpy>=2,<2.3
+robosuite==1.4.0
+mujoco==3.2.3
+bddl==1.0.1
+gym==0.25.2
+h5py>=3.8,<4
+easydict>=1.9
+PyYAML>=6
+matplotlib>=3.5,<4
+cloudpickle>=2

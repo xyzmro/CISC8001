@@ -1,0 +1,23 @@
+\begin{table}[tb]
+  \caption{Conformal alarms at $\alpha=0.05$, averaged over shifts. FPR$_{\text{nom}}$ is
+  measured on held-out nominal successes (guaranteed $\le\alpha$ by \cref{prop:conformal});
+  FPR$_{\text{shift}}$ on shifted successes (no guarantee). TPR is measured on shifted
+  failures.}
+  \label{tab:conformal}
+  \centering
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{llccc}
+    \toprule
+    Policy & Signal & FPR$_{\text{nom}}$ & FPR$_{\text{shift}}$ & TPR \\
+    \midrule
+    \multirow{3}{*}{DP} & best single (multimodal) & 0.67 & 0.63 & 1.00 \\
+                        & worst single (temporal)& 0.00 & 0.00 & 0.00 \\
+                        & Ens.        & 0.00 & 0.00 & 0.00 \\
+    \midrule
+    \multirow{3}{*}{kNN-BC} & best single (obs-density) & 1.00 & 0.99 & 1.00 \\
+                        & worst single (temporal)& 0.00 & 0.00 & 0.00 \\
+                        & Ens.        & 0.83 & 0.83 & 0.98 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

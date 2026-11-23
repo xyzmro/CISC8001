@@ -1,0 +1,308 @@
+{
+ "table": "tab:nominal",
+ "conditions": [
+  "nominal",
+  "object_layout",
+  "occlusion",
+  "paraphrase",
+  "appearance"
+ ],
+ "policies": [
+  "dp",
+  "fm",
+  "knn"
+ ],
+ "cells": {
+  "dp": {
+   "nominal": {
+    "mean": 16.666666666666664,
+    "std": 24.03700850309326,
+    "n": 90,
+    "k": 15,
+    "ci": [
+     10.368397504925966,
+     25.694073723186083
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 50.0
+    }
+   },
+   "object_layout": {
+    "mean": 2.2222222222222223,
+    "std": 6.285393610547089,
+    "n": 44,
+    "k": 1,
+    "ci": [
+     0.40231483856370126,
+     11.807979131537632
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 6.666666666666667
+    }
+   },
+   "occlusion": {
+    "mean": 24.444444444444446,
+    "std": 36.2433476228891,
+    "n": 44,
+    "k": 10,
+    "ci": [
+     12.841810830185086,
+     36.992642867015675
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 73.33333333333334
+    }
+   },
+   "paraphrase": {
+    "mean": null,
+    "std": null,
+    "n": 0,
+    "k": 0,
+    "ci": null,
+    "n_runs": 0,
+    "by_suite": {}
+   },
+   "appearance": {
+    "mean": 21.666666666666668,
+    "std": 30.912061651652344,
+    "n": 44,
+    "k": 9,
+    "ci": [
+     11.153127823467596,
+     34.50086368183322
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 65.0
+    }
+   }
+  },
+  "fm": {
+   "nominal": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 70,
+    "k": 0,
+    "ci": [
+     0.0,
+     5.202487486728348
+    ],
+    "n_runs": 7,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 0.0
+    }
+   },
+   "object_layout": {
+    "mean": 2.857142857142857,
+    "std": 6.9985421222376525,
+    "n": 35,
+    "k": 1,
+    "ci": [
+     0.5061361365853362,
+     14.53340909327131
+    ],
+    "n_runs": 7,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 6.666666666666667
+    }
+   },
+   "occlusion": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 35,
+    "k": 0,
+    "ci": [
+     0.0,
+     9.890426758938869
+    ],
+    "n_runs": 7,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 0.0
+    }
+   },
+   "paraphrase": {
+    "mean": null,
+    "std": null,
+    "n": 0,
+    "k": 0,
+    "ci": null,
+    "n_runs": 0,
+    "by_suite": {}
+   },
+   "appearance": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 35,
+    "k": 0,
+    "ci": [
+     0.0,
+     9.890426758938869
+    ],
+    "n_runs": 7,
+    "by_suite": {
+     "libero_goal": 0.0,
+     "libero_object": 0.0,
+     "libero_spatial": 0.0
+    }
+   }
+  },
+  "knn": {
+   "nominal": {
+    "mean": 73.33333333333333,
+    "std": 16.99673171197595,
+    "n": 90,
+    "k": 66,
+    "ci": [
+     63.37996218328292,
+     81.37630795703863
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 90.0,
+     "libero_object": 80.00000000000001,
+     "libero_spatial": 50.0
+    }
+   },
+   "object_layout": {
+    "mean": 42.22222222222223,
+    "std": 41.5739709641549,
+    "n": 45,
+    "k": 19,
+    "ci": [
+     28.96848798168781,
+     56.699467204055495
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 100.0,
+     "libero_object": 13.333333333333334,
+     "libero_spatial": 13.333333333333334
+    }
+   },
+   "occlusion": {
+    "mean": 86.66666666666667,
+    "std": 18.85618083164127,
+    "n": 45,
+    "k": 39,
+    "ci": [
+     73.8224177587027,
+     93.74293636565034
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 100.0,
+     "libero_object": 60.0,
+     "libero_spatial": 100.0
+    }
+   },
+   "paraphrase": {
+    "mean": null,
+    "std": null,
+    "n": 0,
+    "k": 0,
+    "ci": null,
+    "n_runs": 0,
+    "by_suite": {}
+   },
+   "appearance": {
+    "mean": 66.66666666666666,
+    "std": 24.944382578492945,
+    "n": 45,
+    "k": 30,
+    "ci": [
+     52.0702168092554,
+     78.64130779272324
+    ],
+    "n_runs": 9,
+    "by_suite": {
+     "libero_goal": 100.0,
+     "libero_object": 40.00000000000001,
+     "libero_spatial": 60.0
+    }
+   }
+  }
+ },
+ "severity": {
+  "knn": {
+   "object_layout": {
+    "magnitudes": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.65,
+     0.8
+    ],
+    "success": [
+     0.0,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "runs": 1
+   },
+   "occlusion": {
+    "magnitudes": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.65,
+     0.8
+    ],
+    "success": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "runs": 1
+   },
+   "appearance": {
+    "magnitudes": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.65,
+     0.8
+    ],
+    "success": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "runs": 1
+   }
+  }
+ },
+ "status": {
+  "dp": "ok",
+  "fm": "ok",
+  "smolvla": "missing"
+ }
+}

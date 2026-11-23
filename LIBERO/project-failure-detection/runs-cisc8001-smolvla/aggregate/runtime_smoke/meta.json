@@ -1,0 +1,58 @@
+{
+ "protocol": {
+  "name": "smolvla_smoke",
+  "suites": [
+   "libero_spatial"
+  ],
+  "n_tasks": 1,
+  "seeds": [
+   0
+  ],
+  "shifts": [
+   "object_layout",
+   "occlusion",
+   "paraphrase",
+   "appearance"
+  ],
+  "policies": [
+   "smolvla"
+  ],
+  "severities": {},
+  "n_probe": 6,
+  "n_fit": 2,
+  "n_cal": 2,
+  "n_eval": 2,
+  "n_shift_inits": 2,
+  "max_steps": 200,
+  "alpha": 0.05,
+  "alarm_window": 5,
+  "horizon": 8,
+  "n_samples": 2,
+  "knn_k": 10,
+  "density": "knn",
+  "time_bins": 10,
+  "encoder": "mobilenet_v3_large",
+  "execution_horizon": 1,
+  "camera_size": 256,
+  "settle_steps": 10,
+  "include_supervised_baselines": false,
+  "protocol_version": 2,
+  "out_root": "runs-cisc8001-smolvla",
+  "tag": "runtime_smoke"
+ },
+ "tag": "runtime_smoke",
+ "n_runs": 1,
+ "policies": [
+  "smolvla"
+ ],
+ "suites": [
+  "libero_spatial"
+ ],
+ "seeds": [
+  0
+ ],
+ "alpha": 0.05,
+ "n_cal": [
+  1
+ ]
+}

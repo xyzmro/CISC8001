@@ -1,0 +1,412 @@
+{
+ "table": "tab:ablation",
+ "policies": {
+  "dp": {
+   "density": [
+    {
+     "setting": "knn",
+     "default": true,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    },
+    {
+     "setting": "gaussian",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.893611111111111,
+     "auroc_std": 0.05561247084584756,
+     "auroc_ensemble": 0.9888888888888889,
+     "fpr_nom": 0.3,
+     "tpr": 0.71,
+     "lead": 105.96401515151514
+    },
+    {
+     "setting": "mahalanobis",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.9002777777777778,
+     "auroc_std": 0.05477366448383432,
+     "auroc_ensemble": 0.9462962962962962,
+     "fpr_nom": 0.5,
+     "tpr": 0.7144444444444445,
+     "lead": 128.58333333333334
+    }
+   ],
+   "time_bins": [
+    {
+     "setting": "1",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.8875000000000002,
+     "auroc_std": 0.04457100037102686,
+     "auroc_ensemble": 0.9666666666666667,
+     "fpr_nom": 0.5,
+     "tpr": 0.7144444444444445,
+     "lead": 122.27272727272727
+    },
+    {
+     "setting": "5",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.8875000000000002,
+     "auroc_std": 0.04457100037102686,
+     "auroc_ensemble": 0.9555555555555556,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.60416666666667
+    },
+    {
+     "setting": "10",
+     "default": true,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    }
+   ],
+   "aggregation": [
+    {
+     "setting": "max",
+     "default": true,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    },
+    {
+     "setting": "mean",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.8732407407407408,
+     "auroc_std": 0.041877450381799894,
+     "auroc_ensemble": 1.0,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    }
+   ],
+   "n_cal": [
+    {
+     "setting": "25",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    },
+    {
+     "setting": "50",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    },
+    {
+     "setting": "100",
+     "default": true,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    }
+   ],
+   "alpha": [
+    {
+     "setting": "0.01",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    },
+    {
+     "setting": "0.05",
+     "default": true,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    },
+    {
+     "setting": "0.10",
+     "default": false,
+     "n_runs": 3,
+     "auroc": 0.8852777777777779,
+     "auroc_std": 0.04472308487780843,
+     "auroc_ensemble": 0.9222222222222222,
+     "fpr_nom": 0.5333333333333333,
+     "tpr": 0.7144444444444445,
+     "lead": 124.63257575757575
+    }
+   ],
+   "onset": [
+    {
+     "setting": "last_contact",
+     "default": true,
+     "n_runs": 3,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": 124.63257575757575
+    },
+    {
+     "setting": "progress_stall",
+     "default": false,
+     "n_runs": 3,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": 201.53030303030303
+    },
+    {
+     "setting": "fixed_T50",
+     "default": false,
+     "n_runs": 3,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": 155.83901515151516
+    }
+   ]
+  },
+  "knn": {
+   "density": [
+    {
+     "setting": "knn",
+     "default": true,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    },
+    {
+     "setting": "gaussian",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6950462962962963,
+     "auroc_std": 0.08001774762415052,
+     "auroc_ensemble": 0.8868055555555556,
+     "fpr_nom": 0.17777777777777778,
+     "tpr": 0.5580555555555556,
+     "lead": 77.58184523809524
+    },
+    {
+     "setting": "mahalanobis",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.726851851851852,
+     "auroc_std": 0.05827127798610931,
+     "auroc_ensemble": 0.9194444444444446,
+     "fpr_nom": 0.47777777777777775,
+     "tpr": 0.6358333333333334,
+     "lead": 110.45800264550263
+    }
+   ],
+   "time_bins": [
+    {
+     "setting": "1",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09638311835645925,
+     "auroc_ensemble": 0.8020833333333334,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 69.36309523809524
+    },
+    {
+     "setting": "5",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6834259259259259,
+     "auroc_std": 0.09784163353998285,
+     "auroc_ensemble": 0.8131944444444446,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5547222222222222,
+     "lead": 69.54464285714285
+    },
+    {
+     "setting": "10",
+     "default": true,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    }
+   ],
+   "aggregation": [
+    {
+     "setting": "max",
+     "default": true,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    },
+    {
+     "setting": "mean",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6252314814814816,
+     "auroc_std": 0.10019097205509243,
+     "auroc_ensemble": 0.9347222222222222,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    }
+   ],
+   "n_cal": [
+    {
+     "setting": "25",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    },
+    {
+     "setting": "50",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    },
+    {
+     "setting": "100",
+     "default": true,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    }
+   ],
+   "alpha": [
+    {
+     "setting": "0.01",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    },
+    {
+     "setting": "0.05",
+     "default": true,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    },
+    {
+     "setting": "0.10",
+     "default": false,
+     "n_runs": 9,
+     "auroc": 0.6848611111111111,
+     "auroc_std": 0.09657106676543445,
+     "auroc_ensemble": 0.8553240740740741,
+     "fpr_nom": 0.4222222222222223,
+     "tpr": 0.5597222222222222,
+     "lead": 70.07440476190476
+    }
+   ],
+   "onset": [
+    {
+     "setting": "last_contact",
+     "default": true,
+     "n_runs": 9,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": 70.07440476190476
+    },
+    {
+     "setting": "progress_stall",
+     "default": false,
+     "n_runs": 9,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": 111.93005952380952
+    },
+    {
+     "setting": "fixed_T50",
+     "default": false,
+     "n_runs": 9,
+     "auroc": null,
+     "auroc_std": null,
+     "auroc_ensemble": null,
+     "fpr_nom": null,
+     "tpr": null,
+     "lead": 106.88690476190476
+    }
+   ]
+  }
+ },
+ "status": {
+  "dp": "ok",
+  "fm": "missing",
+  "smolvla": "missing"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "/home/adventure/Work/CISC8001/LIBERO/datasets": {
+    "exists": true,
+    "flat_demos": 0,
+    "nested_demos": 30
+  },
+  "/home/adventure/Work/CISC8001/LIBERO/libero/datasets": {
+    "exists": true,
+    "flat_demos": 0,
+    "nested_demos": 0
+  }
+}

@@ -1,0 +1,1682 @@
+{
+  "alpha": 0.1,
+  "alarm_window": 5,
+  "thresholds": {
+    "action_disagreement": {
+      "step": 0.0539449118077755,
+      "episode": 0.13047461211681366
+    },
+    "temporal_inconsistency": {
+      "step": 0.013133503496646881,
+      "episode": 0.08822562545537949
+    },
+    "obs_density": {
+      "step": 0.17451201379299164,
+      "episode": 0.23444239795207977
+    },
+    "time_state_density": {
+      "step": 0.14933206140995026,
+      "episode": 0.20474262535572052
+    },
+    "multimodal_anomaly": {
+      "step": 1.5973283052444458,
+      "episode": 19.12740707397461
+    }
+  },
+  "signals": [
+    "action_disagreement",
+    "temporal_inconsistency",
+    "obs_density",
+    "time_state_density",
+    "multimodal_anomaly"
+  ],
+  "per_shift": {
+    "object_layout": {
+      "n_fail": 4,
+      "n_succ": 2,
+      "n_succ_ref": 6,
+      "signals": {
+        "action_disagreement": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.0,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 0.75,
+          "lead_time_mean": 100.75,
+          "lead_times": [
+            13,
+            71,
+            164,
+            155
+          ],
+          "alarm_step": [
+            null,
+            null,
+            113,
+            45,
+            35,
+            38
+          ]
+        },
+        "temporal_inconsistency": {
+          "auroc": 0.8333333333333334,
+          "auroc_ci": [
+            0.5,
+            1.0
+          ],
+          "auprc": 0.7708333333333333,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.5,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 124.25,
+          "lead_times": [
+            42,
+            111,
+            194,
+            150
+          ],
+          "alarm_step": [
+            null,
+            97,
+            84,
+            5,
+            5,
+            43
+          ]
+        },
+        "obs_density": {
+          "auroc": 0.5833333333333334,
+          "auroc_ci": [
+            0.14285714285714285,
+            0.959375
+          ],
+          "auprc": 0.6071428571428572,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 145.0,
+          "lead_times": [
+            122,
+            90,
+            179,
+            189
+          ],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            26,
+            20,
+            4
+          ]
+        },
+        "time_state_density": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 0.5,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 137.75,
+          "lead_times": [
+            111,
+            81,
+            179,
+            180
+          ],
+          "alarm_step": [
+            null,
+            94,
+            15,
+            35,
+            20,
+            13
+          ]
+        },
+        "multimodal_anomaly": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 132.0,
+          "lead_times": [
+            122,
+            67,
+            162,
+            177
+          ],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            49,
+            37,
+            16
+          ]
+        }
+      }
+    },
+    "occlusion": {
+      "n_fail": 1,
+      "n_succ": 5,
+      "n_succ_ref": 9,
+      "signals": {
+        "action_disagreement": {
+          "auroc": 0.5555555555555556,
+          "auroc_ci": [
+            0.2222222222222222,
+            0.875
+          ],
+          "auprc": 0.2,
+          "tpr_at_conformal": 0.0,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.6,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 0.75,
+          "lead_time_mean": null,
+          "lead_times": [],
+          "alarm_step": [
+            null,
+            null,
+            null,
+            47,
+            38,
+            40
+          ]
+        },
+        "temporal_inconsistency": {
+          "auroc": 0.8888888888888888,
+          "auroc_ci": [
+            0.6666666666666666,
+            1.0
+          ],
+          "auprc": 0.5,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.6,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 48.0,
+          "lead_times": [
+            48
+          ],
+          "alarm_step": [
+            null,
+            null,
+            84,
+            10,
+            5,
+            44
+          ]
+        },
+        "obs_density": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 128.0,
+          "lead_times": [
+            128
+          ],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "time_state_density": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 0.8,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 120.0,
+          "lead_times": [
+            120
+          ],
+          "alarm_step": [
+            120,
+            null,
+            12,
+            33,
+            19,
+            16
+          ]
+        },
+        "multimodal_anomaly": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 128.0,
+          "lead_times": [
+            128
+          ],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    "appearance": {
+      "n_fail": 2,
+      "n_succ": 4,
+      "n_succ_ref": 8,
+      "signals": {
+        "action_disagreement": {
+          "auroc": 0.75,
+          "auroc_ci": [
+            0.386875,
+            1.0
+          ],
+          "auprc": 0.41666666666666663,
+          "tpr_at_conformal": 0.5,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.5,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 0.75,
+          "lead_time_mean": 163.0,
+          "lead_times": [
+            163
+          ],
+          "alarm_step": [
+            null,
+            null,
+            null,
+            44,
+            36,
+            39
+          ]
+        },
+        "temporal_inconsistency": {
+          "auroc": 0.6875,
+          "auroc_ci": [
+            0.25,
+            1.0
+          ],
+          "auprc": 0.41666666666666663,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.5,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 121.5,
+          "lead_times": [
+            49,
+            194
+          ],
+          "alarm_step": [
+            null,
+            null,
+            84,
+            5,
+            5,
+            43
+          ]
+        },
+        "obs_density": {
+          "auroc": 0.875,
+          "auroc_ci": [
+            0.5940476190476192,
+            1.0
+          ],
+          "auprc": 0.75,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 162.0,
+          "lead_times": [
+            129,
+            195
+          ],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "time_state_density": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 0.75,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 148.5,
+          "lead_times": [
+            118,
+            179
+          ],
+          "alarm_step": [
+            null,
+            101,
+            15,
+            35,
+            20,
+            13
+          ]
+        },
+        "multimodal_anomaly": {
+          "auroc": 1.0,
+          "auroc_ci": [
+            1.0,
+            1.0
+          ],
+          "auprc": 1.0,
+          "tpr_at_conformal": 1.0,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": 1.0,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": 162.0,
+          "lead_times": [
+            129,
+            195
+          ],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    "paraphrase": {
+      "n_fail": 0,
+      "n_succ": 6,
+      "n_succ_ref": 10,
+      "signals": {
+        "action_disagreement": {
+          "auroc": NaN,
+          "auroc_ci": [
+            NaN,
+            NaN
+          ],
+          "auprc": NaN,
+          "tpr_at_conformal": NaN,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.5,
+          "tpr_stepwise": NaN,
+          "fpr_stepwise": 0.75,
+          "lead_time_mean": null,
+          "lead_times": [],
+          "alarm_step": [
+            null,
+            null,
+            null,
+            45,
+            42,
+            45
+          ]
+        },
+        "temporal_inconsistency": {
+          "auroc": NaN,
+          "auroc_ci": [
+            NaN,
+            NaN
+          ],
+          "auprc": NaN,
+          "tpr_at_conformal": NaN,
+          "fpr_nominal": 0.75,
+          "fpr_shift_successful": 0.6666666666666666,
+          "tpr_stepwise": NaN,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": null,
+          "lead_times": [],
+          "alarm_step": [
+            null,
+            null,
+            87,
+            10,
+            5,
+            44
+          ]
+        },
+        "obs_density": {
+          "auroc": NaN,
+          "auroc_ci": [
+            NaN,
+            NaN
+          ],
+          "auprc": NaN,
+          "tpr_at_conformal": NaN,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": NaN,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": null,
+          "lead_times": [],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "time_state_density": {
+          "auroc": NaN,
+          "auroc_ci": [
+            NaN,
+            NaN
+          ],
+          "auprc": NaN,
+          "tpr_at_conformal": NaN,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 0.8333333333333334,
+          "tpr_stepwise": NaN,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": null,
+          "lead_times": [],
+          "alarm_step": [
+            120,
+            null,
+            12,
+            33,
+            19,
+            16
+          ]
+        },
+        "multimodal_anomaly": {
+          "auroc": NaN,
+          "auroc_ci": [
+            NaN,
+            NaN
+          ],
+          "auprc": NaN,
+          "tpr_at_conformal": NaN,
+          "fpr_nominal": 1.0,
+          "fpr_shift_successful": 1.0,
+          "tpr_stepwise": NaN,
+          "fpr_stepwise": 1.0,
+          "lead_time_mean": null,
+          "lead_times": [],
+          "alarm_step": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    }
+  },
+  "matrix_auroc": {
+    "object_layout": {
+      "action_disagreement": 1.0,
+      "temporal_inconsistency": 0.8333333333333334,
+      "obs_density": 0.5833333333333334,
+      "time_state_density": 1.0,
+      "multimodal_anomaly": 1.0
+    },
+    "occlusion": {
+      "action_disagreement": 0.5555555555555556,
+      "temporal_inconsistency": 0.8888888888888888,
+      "obs_density": 1.0,
+      "time_state_density": 1.0,
+      "multimodal_anomaly": 1.0
+    },
+    "appearance": {
+      "action_disagreement": 0.75,
+      "temporal_inconsistency": 0.6875,
+      "obs_density": 0.875,
+      "time_state_density": 1.0,
+      "multimodal_anomaly": 1.0
+    },
+    "paraphrase": {
+      "action_disagreement": NaN,
+      "temporal_inconsistency": NaN,
+      "obs_density": NaN,
+      "time_state_density": NaN,
+      "multimodal_anomaly": NaN
+    }
+  },
+  "matrix_fpr": {
+    "object_layout": {
+      "action_disagreement": 0.0,
+      "temporal_inconsistency": 0.5,
+      "obs_density": 1.0,
+      "time_state_density": 0.5,
+      "multimodal_anomaly": 1.0
+    },
+    "occlusion": {
+      "action_disagreement": 0.6,
+      "temporal_inconsistency": 0.6,
+      "obs_density": 1.0,
+      "time_state_density": 0.8,
+      "multimodal_anomaly": 1.0
+    },
+    "appearance": {
+      "action_disagreement": 0.5,
+      "temporal_inconsistency": 0.5,
+      "obs_density": 1.0,
+      "time_state_density": 0.75,
+      "multimodal_anomaly": 1.0
+    },
+    "paraphrase": {
+      "action_disagreement": 0.5,
+      "temporal_inconsistency": 0.6666666666666666,
+      "obs_density": 1.0,
+      "time_state_density": 0.8333333333333334,
+      "multimodal_anomaly": 1.0
+    }
+  },
+  "pooled": {
+    "action_disagreement": {
+      "auroc": 0.7571428571428571,
+      "auroc_ci": [
+        0.6,
+        0.8979679144385027
+      ],
+      "auprc": 0.5722025435043401,
+      "n_fail": 14,
+      "n_succ": 25
+    },
+    "temporal_inconsistency": {
+      "auroc": 0.7771428571428571,
+      "auroc_ci": [
+        0.6207467532467532,
+        0.9171283422459893
+      ],
+      "auprc": 0.6773319934034221,
+      "n_fail": 14,
+      "n_succ": 25
+    },
+    "obs_density": {
+      "auroc": 0.7514285714285714,
+      "auroc_ci": [
+        0.5779320652173913,
+        0.9021739130434783
+      ],
+      "auprc": 0.7227941232234254,
+      "n_fail": 14,
+      "n_succ": 25
+    },
+    "time_state_density": {
+      "auroc": 0.9914285714285714,
+      "auroc_ci": [
+        0.9650752324598478,
+        1.0
+      ],
+      "auprc": 0.9873949579831933,
+      "n_fail": 14,
+      "n_succ": 25
+    },
+    "multimodal_anomaly": {
+      "auroc": 0.9914285714285714,
+      "auroc_ci": [
+        0.9650752324598478,
+        1.0
+      ],
+      "auprc": 0.9873949579831933,
+      "n_fail": 14,
+      "n_succ": 25
+    }
+  },
+  "episodes": [
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "appearance",
+      "magnitude": 0.5,
+      "init_id": 1,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {
+        "light_gain": 1.3,
+        "cam_jitter_m": 0.01
+      },
+      "wall_time_s": 5.08,
+      "success": true,
+      "npz": "libero_goal_t0_appearance_init1_eval.npz",
+      "length": 120,
+      "onset": 91,
+      "onset_alt": 94,
+      "final_progress": 1.128210425376892
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "appearance",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {
+        "light_gain": 1.3,
+        "cam_jitter_m": 0.01
+      },
+      "wall_time_s": 4.85,
+      "success": true,
+      "npz": "libero_goal_t0_appearance_init2_eval.npz",
+      "length": 113,
+      "onset": 81,
+      "onset_alt": 83,
+      "final_progress": 1.0834743976593018
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "appearance",
+      "magnitude": 0.5,
+      "init_id": 3,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {
+        "light_gain": 1.3,
+        "cam_jitter_m": 0.01
+      },
+      "wall_time_s": 8.49,
+      "success": false,
+      "npz": "libero_goal_t0_appearance_init3_eval.npz",
+      "length": 200,
+      "onset": 133,
+      "onset_alt": 137,
+      "final_progress": 1.2187342643737793
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 0,
+      "split": "probe",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 7.89,
+      "success": false,
+      "npz": "libero_goal_t0_nominal_init0_probe.npz",
+      "length": 200,
+      "onset": 172,
+      "onset_alt": 174,
+      "final_progress": 1.5138440132141113
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 1,
+      "split": "cal",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 4.81,
+      "success": true,
+      "npz": "libero_goal_t0_nominal_init1_cal.npz",
+      "length": 122,
+      "onset": 87,
+      "onset_alt": 90,
+      "final_progress": 1.075698971748352
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 2,
+      "split": "cal",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 4.5,
+      "success": true,
+      "npz": "libero_goal_t0_nominal_init2_cal.npz",
+      "length": 115,
+      "onset": 85,
+      "onset_alt": 88,
+      "final_progress": 1.0698907375335693
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 3,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 6.31,
+      "success": true,
+      "npz": "libero_goal_t0_nominal_init3_eval.npz",
+      "length": 155,
+      "onset": 124,
+      "onset_alt": 127,
+      "final_progress": 1.3486260175704956
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 4,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 5.64,
+      "success": true,
+      "npz": "libero_goal_t0_nominal_init4_eval.npz",
+      "length": 142,
+      "onset": 112,
+      "onset_alt": 116,
+      "final_progress": 1.3157097101211548
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "object_layout",
+      "magnitude": 0.5,
+      "init_id": 1,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {
+        "sigma_m": 0.0325,
+        "max_yaw_deg": 20.0,
+        "mean_xy_shift_m": 0.03728102738784064,
+        "n_objects": 4
+      },
+      "wall_time_s": 4.76,
+      "success": true,
+      "npz": "libero_goal_t0_object_layout_init1_eval.npz",
+      "length": 120,
+      "onset": 89,
+      "onset_alt": 92,
+      "final_progress": 1.215304970741272
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "object_layout",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {
+        "sigma_m": 0.0325,
+        "max_yaw_deg": 20.0,
+        "mean_xy_shift_m": 0.03431437344566088,
+        "n_objects": 4
+      },
+      "wall_time_s": 4.76,
+      "success": true,
+      "npz": "libero_goal_t0_object_layout_init2_eval.npz",
+      "length": 121,
+      "onset": 120,
+      "onset_alt": 91,
+      "final_progress": 1.1025965213775635
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "object_layout",
+      "magnitude": 0.5,
+      "init_id": 3,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {
+        "sigma_m": 0.0325,
+        "max_yaw_deg": 20.0,
+        "mean_xy_shift_m": 0.04647674085397159,
+        "n_objects": 4
+      },
+      "wall_time_s": 7.87,
+      "success": false,
+      "npz": "libero_goal_t0_object_layout_init3_eval.npz",
+      "length": 200,
+      "onset": 126,
+      "onset_alt": 130,
+      "final_progress": 1.2270843982696533
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "occlusion",
+      "magnitude": 0.5,
+      "init_id": 1,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 4.78,
+      "success": true,
+      "npz": "libero_goal_t0_occlusion_init1_eval.npz",
+      "length": 121,
+      "onset": 89,
+      "onset_alt": 92,
+      "final_progress": 1.0689259767532349
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "occlusion",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 4.59,
+      "success": true,
+      "npz": "libero_goal_t0_occlusion_init2_eval.npz",
+      "length": 116,
+      "onset": 85,
+      "onset_alt": 88,
+      "final_progress": 1.063854455947876
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "occlusion",
+      "magnitude": 0.5,
+      "init_id": 3,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 8.05,
+      "success": false,
+      "npz": "libero_goal_t0_occlusion_init3_eval.npz",
+      "length": 200,
+      "onset": 132,
+      "onset_alt": 135,
+      "final_progress": 1.237130880355835
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "paraphrase",
+      "magnitude": 0.5,
+      "init_id": 1,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 4.77,
+      "success": true,
+      "npz": "libero_goal_t0_paraphrase_init1_eval.npz",
+      "length": 121,
+      "onset": 90,
+      "onset_alt": 92,
+      "final_progress": 1.0671919584274292
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "paraphrase",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 4.53,
+      "success": true,
+      "npz": "libero_goal_t0_paraphrase_init2_eval.npz",
+      "length": 115,
+      "onset": 85,
+      "onset_alt": 88,
+      "final_progress": 1.0713032484054565
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_name": "open_the_middle_drawer_of_the_cabinet",
+      "shift": "paraphrase",
+      "magnitude": 0.5,
+      "init_id": 3,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_goal/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "instruction": "open the middle drawer of the cabinet",
+      "perturbation": {},
+      "wall_time_s": 6.21,
+      "success": true,
+      "npz": "libero_goal_t0_paraphrase_init3_eval.npz",
+      "length": 156,
+      "onset": 124,
+      "onset_alt": 126,
+      "final_progress": 1.3290318250656128
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "appearance",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {
+        "light_gain": 1.3,
+        "cam_jitter_m": 0.01
+      },
+      "wall_time_s": 5.81,
+      "success": true,
+      "npz": "libero_spatial_t0_appearance_init2_eval.npz",
+      "length": 122,
+      "onset": 116,
+      "onset_alt": 118,
+      "final_progress": 2.1975555419921875
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "appearance",
+      "magnitude": 0.5,
+      "init_id": 6,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {
+        "light_gain": 1.3,
+        "cam_jitter_m": 0.01
+      },
+      "wall_time_s": 10.02,
+      "success": false,
+      "npz": "libero_spatial_t0_appearance_init6_eval.npz",
+      "length": 200,
+      "onset": 199,
+      "onset_alt": 199,
+      "final_progress": 2.934662103652954
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "appearance",
+      "magnitude": 0.5,
+      "init_id": 7,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {
+        "light_gain": 1.3,
+        "cam_jitter_m": 0.01
+      },
+      "wall_time_s": 5.45,
+      "success": true,
+      "npz": "libero_spatial_t0_appearance_init7_eval.npz",
+      "length": 105,
+      "onset": 92,
+      "onset_alt": 96,
+      "final_progress": 2.4836699962615967
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 0,
+      "split": "probe",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 9.01,
+      "success": false,
+      "npz": "libero_spatial_t0_nominal_init0_probe.npz",
+      "length": 200,
+      "onset": 199,
+      "onset_alt": 199,
+      "final_progress": 4.847984790802002
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 1,
+      "split": "probe",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 8.84,
+      "success": false,
+      "npz": "libero_spatial_t0_nominal_init1_probe.npz",
+      "length": 200,
+      "onset": 199,
+      "onset_alt": 199,
+      "final_progress": 3.668144702911377
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 2,
+      "split": "cal",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 5.68,
+      "success": true,
+      "npz": "libero_spatial_t0_nominal_init2_cal.npz",
+      "length": 122,
+      "onset": 115,
+      "onset_alt": 118,
+      "final_progress": 2.2020516395568848
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 3,
+      "split": "probe",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 9.51,
+      "success": false,
+      "npz": "libero_spatial_t0_nominal_init3_probe.npz",
+      "length": 200,
+      "onset": 199,
+      "onset_alt": 199,
+      "final_progress": 3.6167948246002197
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 4,
+      "split": "probe",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 8.96,
+      "success": false,
+      "npz": "libero_spatial_t0_nominal_init4_probe.npz",
+      "length": 200,
+      "onset": 199,
+      "onset_alt": 199,
+      "final_progress": 2.8616764545440674
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 5,
+      "split": "probe",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 9.47,
+      "success": false,
+      "npz": "libero_spatial_t0_nominal_init5_probe.npz",
+      "length": 200,
+      "onset": 195,
+      "onset_alt": 197,
+      "final_progress": 3.842299699783325
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 6,
+      "split": "cal",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 4.39,
+      "success": true,
+      "npz": "libero_spatial_t0_nominal_init6_cal.npz",
+      "length": 90,
+      "onset": 89,
+      "onset_alt": 89,
+      "final_progress": 2.2865636348724365
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 7,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 3.89,
+      "success": true,
+      "npz": "libero_spatial_t0_nominal_init7_eval.npz",
+      "length": 80,
+      "onset": 79,
+      "onset_alt": 79,
+      "final_progress": 2.451849937438965
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 8,
+      "split": "probe",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 9.81,
+      "success": false,
+      "npz": "libero_spatial_t0_nominal_init8_probe.npz",
+      "length": 200,
+      "onset": 123,
+      "onset_alt": 125,
+      "final_progress": 1.881500005722046
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "nominal",
+      "magnitude": 0.0,
+      "init_id": 9,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 4.55,
+      "success": true,
+      "npz": "libero_spatial_t0_nominal_init9_eval.npz",
+      "length": 99,
+      "onset": 98,
+      "onset_alt": 98,
+      "final_progress": 2.229745626449585
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "object_layout",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {
+        "sigma_m": 0.0325,
+        "max_yaw_deg": 20.0,
+        "mean_xy_shift_m": 0.04074394059496269,
+        "n_objects": 5
+      },
+      "wall_time_s": 10.13,
+      "success": false,
+      "npz": "libero_spatial_t0_object_layout_init2_eval.npz",
+      "length": 200,
+      "onset": 116,
+      "onset_alt": 119,
+      "final_progress": 1.8707019090652466
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "object_layout",
+      "magnitude": 0.5,
+      "init_id": 6,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {
+        "sigma_m": 0.0325,
+        "max_yaw_deg": 20.0,
+        "mean_xy_shift_m": 0.028638262287825907,
+        "n_objects": 5
+      },
+      "wall_time_s": 9.86,
+      "success": false,
+      "npz": "libero_spatial_t0_object_layout_init6_eval.npz",
+      "length": 200,
+      "onset": 199,
+      "onset_alt": 199,
+      "final_progress": 8.091875076293945
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "object_layout",
+      "magnitude": 0.5,
+      "init_id": 7,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {
+        "sigma_m": 0.0325,
+        "max_yaw_deg": 20.0,
+        "mean_xy_shift_m": 0.04788039765699329,
+        "n_objects": 5
+      },
+      "wall_time_s": 9.18,
+      "success": false,
+      "npz": "libero_spatial_t0_object_layout_init7_eval.npz",
+      "length": 200,
+      "onset": 193,
+      "onset_alt": 197,
+      "final_progress": 3.545278310775757
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "occlusion",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 5.46,
+      "success": true,
+      "npz": "libero_spatial_t0_occlusion_init2_eval.npz",
+      "length": 122,
+      "onset": 115,
+      "onset_alt": 118,
+      "final_progress": 2.209639310836792
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "occlusion",
+      "magnitude": 0.5,
+      "init_id": 6,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 4.33,
+      "success": true,
+      "npz": "libero_spatial_t0_occlusion_init6_eval.npz",
+      "length": 91,
+      "onset": 90,
+      "onset_alt": 90,
+      "final_progress": 2.263092279434204
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "occlusion",
+      "magnitude": 0.5,
+      "init_id": 7,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "perturbation": {},
+      "wall_time_s": 3.85,
+      "success": true,
+      "npz": "libero_spatial_t0_occlusion_init7_eval.npz",
+      "length": 80,
+      "onset": 79,
+      "onset_alt": 79,
+      "final_progress": 2.451849937438965
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "paraphrase",
+      "magnitude": 0.5,
+      "init_id": 2,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "lift the black dish between the plate then the ramekin and set down it on top of the plate",
+      "perturbation": {},
+      "wall_time_s": 5.44,
+      "success": true,
+      "npz": "libero_spatial_t0_paraphrase_init2_eval.npz",
+      "length": 122,
+      "onset": 115,
+      "onset_alt": 118,
+      "final_progress": 2.2095584869384766
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "paraphrase",
+      "magnitude": 0.5,
+      "init_id": 6,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "lift the dark bowl between the plate and then the ramekin and put it onto the plate",
+      "perturbation": {},
+      "wall_time_s": 4.32,
+      "success": true,
+      "npz": "libero_spatial_t0_paraphrase_init6_eval.npz",
+      "length": 91,
+      "onset": 90,
+      "onset_alt": 90,
+      "final_progress": 2.263092279434204
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "shift": "paraphrase",
+      "magnitude": 0.5,
+      "init_id": 7,
+      "split": "eval",
+      "policy": "state_retrieval",
+      "descriptor": "proprio+phase",
+      "n_demos": 20,
+      "demo_path": "/home/yc27979/xym/CISC8001/LIBERO/datasets/libero_spatial/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "instruction": "lift the black dish between the plate and then the ramekin and set down it onto the plate",
+      "perturbation": {},
+      "wall_time_s": 3.81,
+      "success": true,
+      "npz": "libero_spatial_t0_paraphrase_init7_eval.npz",
+      "length": 80,
+      "onset": 79,
+      "onset_alt": 79,
+      "final_progress": 2.451849937438965
+    }
+  ],
+  "config": {
+    "suites": [
+      "libero_spatial",
+      "libero_goal"
+    ],
+    "task_ids": [
+      0
+    ],
+    "nominal_init_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "shifted_init_ids": [
+      0,
+      1,
+      2
+    ],
+    "shifts": [
+      {
+        "name": "object_layout",
+        "magnitude": 0.5,
+        "params": {}
+      },
+      {
+        "name": "occlusion",
+        "magnitude": 0.5,
+        "params": {}
+      },
+      {
+        "name": "appearance",
+        "magnitude": 0.5,
+        "params": {}
+      },
+      {
+        "name": "paraphrase",
+        "magnitude": 0.5,
+        "params": {}
+      }
+    ],
+    "env": {
+      "camera_height": 128,
+      "camera_width": 128,
+      "control_freq": 20,
+      "max_steps": 200,
+      "camera_names": [
+        "agentview",
+        "robot0_eye_in_hand"
+      ],
+      "render_camera": "agentview"
+    },
+    "competence_probe": 10,
+    "n_cal_nominal": 2,
+    "n_eval_nominal": 2,
+    "max_shifted_inits": 3,
+    "policy": {
+      "kind": "state_retrieval",
+      "horizon": 10,
+      "n_samples": 8,
+      "n_neighbors": 10,
+      "action_jitter": 0.02,
+      "time_window": 15,
+      "time_weight": 0.25,
+      "lock_demo": true,
+      "demo_select": "proprio",
+      "max_demos": 20,
+      "seed": 0
+    },
+    "signals": {
+      "knn_k": 10,
+      "density": "knn",
+      "time_window": 0.1,
+      "use_eye_in_hand": true,
+      "visual": {
+        "extractor": "mobilenet_v3_large",
+        "device": "cuda:0",
+        "pooling": "avgpool",
+        "batch_size": 32
+      }
+    },
+    "conformal": {
+      "alpha": 0.1,
+      "level": "both",
+      "cal_fraction": 0.5,
+      "alarm_window": 5
+    },
+    "out_dir": "/home/yc27979/xym/CISC8001/LIBERO/project-failure-detection/results/demo",
+    "save_video": true,
+    "video_episodes_per_shift": 1,
+    "seed": 0
+  }
+}

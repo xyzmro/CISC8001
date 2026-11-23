@@ -1,0 +1,323 @@
+{
+ "table": "tab:conformal",
+ "alpha": 0.05,
+ "policies": {
+  "dp": {
+   "best_single": {
+    "signal": "multimodal_anomaly",
+    "tpr": 1.0,
+    "fpr_nom": 0.6666666666666666,
+    "fpr_shift": 0.6296296296296297,
+    "fpr_nom_stepwise": 0.8333333333333334
+   },
+   "worst_single": {
+    "signal": "temporal_inconsistency",
+    "tpr": 0.0,
+    "fpr_nom": 0.0,
+    "fpr_shift": 0.0,
+    "fpr_nom_stepwise": 0.16666666666666666
+   },
+   "ensemble": {
+    "tpr": 0.0,
+    "fpr_nom": 0.0,
+    "fpr_shift": 0.0
+   },
+   "per_signal": {
+    "action_disagreement": {
+     "tpr": 0.5166666666666666,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.1759259259259259,
+     "fpr_nom_stepwise": 0.0
+    },
+    "temporal_inconsistency": {
+     "tpr": 0.0,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "fpr_nom_stepwise": 0.16666666666666666
+    },
+    "obs_density": {
+     "tpr": 1.0,
+     "fpr_nom": 1.0,
+     "fpr_shift": 1.0,
+     "fpr_nom_stepwise": 1.0
+    },
+    "time_state_density": {
+     "tpr": 1.0,
+     "fpr_nom": 1.0,
+     "fpr_shift": 0.6666666666666666,
+     "fpr_nom_stepwise": 1.0
+    },
+    "multimodal_anomaly": {
+     "tpr": 1.0,
+     "fpr_nom": 0.6666666666666666,
+     "fpr_shift": 0.6296296296296297,
+     "fpr_nom_stepwise": 0.8333333333333334
+    }
+   },
+   "per_signal_per_shift": {
+    "action_disagreement": {
+     "object_layout": {
+      "tpr": 0.5499999999999999,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.0
+     },
+     "occlusion": {
+      "tpr": 0.5,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.3055555555555555,
+      "fpr_nom_stepwise": 0.0
+     },
+     "appearance": {
+      "tpr": 0.5,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.2222222222222222,
+      "fpr_nom_stepwise": 0.0
+     }
+    },
+    "temporal_inconsistency": {
+     "object_layout": {
+      "tpr": 0.0,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.16666666666666666
+     },
+     "occlusion": {
+      "tpr": 0.0,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.16666666666666666
+     },
+     "appearance": {
+      "tpr": 0.0,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.16666666666666666
+     }
+    },
+    "obs_density": {
+     "object_layout": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 1.0
+     },
+     "occlusion": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 1.0
+     },
+     "appearance": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 1.0
+     }
+    },
+    "time_state_density": {
+     "object_layout": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 1.0
+     },
+     "occlusion": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 1.0
+     },
+     "appearance": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 1.0
+     }
+    },
+    "multimodal_anomaly": {
+     "object_layout": {
+      "tpr": 1.0,
+      "fpr_nom": 0.6666666666666666,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.8333333333333334
+     },
+     "occlusion": {
+      "tpr": 1.0,
+      "fpr_nom": 0.6666666666666666,
+      "fpr_shift": 0.8888888888888888,
+      "fpr_nom_stepwise": 0.8333333333333334
+     },
+     "appearance": {
+      "tpr": 1.0,
+      "fpr_nom": 0.6666666666666666,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 0.8333333333333334
+     }
+    }
+   },
+   "n_runs": 3
+  },
+  "knn": {
+   "best_single": {
+    "signal": "obs_density",
+    "tpr": 1.0,
+    "fpr_nom": 1.0,
+    "fpr_shift": 0.9925925925925926,
+    "fpr_nom_stepwise": 1.0
+   },
+   "worst_single": {
+    "signal": "temporal_inconsistency",
+    "tpr": 0.0,
+    "fpr_nom": 0.0,
+    "fpr_shift": 0.0,
+    "fpr_nom_stepwise": 0.2222222222222222
+   },
+   "ensemble": {
+    "tpr": 0.9833333333333333,
+    "fpr_nom": 0.8333333333333334,
+    "fpr_shift": 0.8291666666666666
+   },
+   "per_signal": {
+    "action_disagreement": {
+     "tpr": 0.11944444444444445,
+     "fpr_nom": 0.16666666666666666,
+     "fpr_shift": 0.07724867724867725,
+     "fpr_nom_stepwise": 0.2777777777777778
+    },
+    "temporal_inconsistency": {
+     "tpr": 0.0,
+     "fpr_nom": 0.0,
+     "fpr_shift": 0.0,
+     "fpr_nom_stepwise": 0.2222222222222222
+    },
+    "obs_density": {
+     "tpr": 1.0,
+     "fpr_nom": 1.0,
+     "fpr_shift": 0.9925925925925926,
+     "fpr_nom_stepwise": 1.0
+    },
+    "time_state_density": {
+     "tpr": 0.975,
+     "fpr_nom": 0.6666666666666666,
+     "fpr_shift": 0.14074074074074075,
+     "fpr_nom_stepwise": 0.7777777777777778
+    },
+    "multimodal_anomaly": {
+     "tpr": 0.4777777777777777,
+     "fpr_nom": 0.2777777777777778,
+     "fpr_shift": 0.11851851851851852,
+     "fpr_nom_stepwise": 0.5555555555555556
+    }
+   },
+   "per_signal_per_shift": {
+    "action_disagreement": {
+     "object_layout": {
+      "tpr": 0.10833333333333334,
+      "fpr_nom": 0.16666666666666666,
+      "fpr_shift": 0.14285714285714285,
+      "fpr_nom_stepwise": 0.2777777777777778
+     },
+     "occlusion": {
+      "tpr": 0.0,
+      "fpr_nom": 0.16666666666666666,
+      "fpr_shift": 0.08888888888888889,
+      "fpr_nom_stepwise": 0.2777777777777778
+     },
+     "appearance": {
+      "tpr": 0.25,
+      "fpr_nom": 0.16666666666666666,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.2777777777777778
+     }
+    },
+    "temporal_inconsistency": {
+     "object_layout": {
+      "tpr": 0.0,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.2222222222222222
+     },
+     "occlusion": {
+      "tpr": 0.0,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.2222222222222222
+     },
+     "appearance": {
+      "tpr": 0.0,
+      "fpr_nom": 0.0,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.2222222222222222
+     }
+    },
+    "obs_density": {
+     "object_layout": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 1.0
+     },
+     "occlusion": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 0.9777777777777779,
+      "fpr_nom_stepwise": 1.0
+     },
+     "appearance": {
+      "tpr": 1.0,
+      "fpr_nom": 1.0,
+      "fpr_shift": 1.0,
+      "fpr_nom_stepwise": 1.0
+     }
+    },
+    "time_state_density": {
+     "object_layout": {
+      "tpr": 0.9249999999999999,
+      "fpr_nom": 0.6666666666666666,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.7777777777777778
+     },
+     "occlusion": {
+      "tpr": 1.0,
+      "fpr_nom": 0.6666666666666666,
+      "fpr_shift": 0.13333333333333336,
+      "fpr_nom_stepwise": 0.7777777777777778
+     },
+     "appearance": {
+      "tpr": 1.0,
+      "fpr_nom": 0.6666666666666666,
+      "fpr_shift": 0.2888888888888889,
+      "fpr_nom_stepwise": 0.7777777777777778
+     }
+    },
+    "multimodal_anomaly": {
+     "object_layout": {
+      "tpr": 0.7666666666666666,
+      "fpr_nom": 0.2777777777777778,
+      "fpr_shift": 0.0,
+      "fpr_nom_stepwise": 0.5555555555555556
+     },
+     "occlusion": {
+      "tpr": 0.0,
+      "fpr_nom": 0.2777777777777778,
+      "fpr_shift": 0.13333333333333336,
+      "fpr_nom_stepwise": 0.5555555555555556
+     },
+     "appearance": {
+      "tpr": 0.6666666666666666,
+      "fpr_nom": 0.2777777777777778,
+      "fpr_shift": 0.2222222222222222,
+      "fpr_nom_stepwise": 0.5555555555555556
+     }
+    }
+   },
+   "n_runs": 9
+  }
+ },
+ "status": {
+  "dp": "ok",
+  "fm": "missing",
+  "smolvla": "missing"
+ }
+}

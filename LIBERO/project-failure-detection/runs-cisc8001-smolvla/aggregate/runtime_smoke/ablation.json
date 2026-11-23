@@ -1,0 +1,144 @@
+{
+ "smolvla": [
+  {
+   "factor": "density",
+   "setting": "knn",
+   "default": true,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "density",
+   "setting": "gaussian",
+   "default": false,
+   "auroc": 0.9333333333333332,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "density",
+   "setting": "mahalanobis",
+   "default": false,
+   "auroc": 0.8666666666666666,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "time_bins",
+   "setting": "1",
+   "default": false,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "time_bins",
+   "setting": "5",
+   "default": false,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "time_bins",
+   "setting": "10",
+   "default": true,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "aggregation",
+   "setting": "max",
+   "default": true,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "aggregation",
+   "setting": "mean",
+   "default": false,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "alpha",
+   "setting": "0.01",
+   "default": false,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "alpha",
+   "setting": "0.05",
+   "default": true,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "alpha",
+   "setting": "0.10",
+   "default": false,
+   "auroc": 1.0,
+   "auroc_ensemble": NaN,
+   "fpr_nom": 0.0,
+   "tpr": 0.0,
+   "lead": NaN
+  },
+  {
+   "factor": "onset",
+   "setting": "last_contact",
+   "default": true,
+   "auroc": NaN,
+   "auroc_ensemble": NaN,
+   "fpr_nom": NaN,
+   "tpr": NaN,
+   "lead": NaN
+  },
+  {
+   "factor": "onset",
+   "setting": "progress_stall",
+   "default": false,
+   "auroc": NaN,
+   "auroc_ensemble": NaN,
+   "fpr_nom": NaN,
+   "tpr": NaN,
+   "lead": NaN
+  },
+  {
+   "factor": "onset",
+   "setting": "fixed_T50",
+   "default": false,
+   "auroc": NaN,
+   "auroc_ensemble": NaN,
+   "fpr_nom": NaN,
+   "tpr": NaN,
+   "lead": NaN
+  }
+ ]
+}

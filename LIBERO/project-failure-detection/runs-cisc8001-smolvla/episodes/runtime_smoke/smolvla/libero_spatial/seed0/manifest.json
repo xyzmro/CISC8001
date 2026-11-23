@@ -1,0 +1,1602 @@
+{
+ "policy": "smolvla",
+ "suite": "libero_spatial",
+ "seed": 0,
+ "protocol": {
+  "name": "smolvla_smoke",
+  "suites": [
+   "libero_spatial"
+  ],
+  "n_tasks": 1,
+  "seeds": [
+   0
+  ],
+  "shifts": [
+   "object_layout",
+   "occlusion",
+   "paraphrase",
+   "appearance"
+  ],
+  "policies": [
+   "smolvla"
+  ],
+  "severities": {},
+  "n_probe": 6,
+  "n_fit": 2,
+  "n_cal": 2,
+  "n_eval": 2,
+  "n_shift_inits": 2,
+  "max_steps": 200,
+  "alpha": 0.05,
+  "alarm_window": 5,
+  "horizon": 8,
+  "n_samples": 2,
+  "knn_k": 10,
+  "density": "knn",
+  "time_bins": 10,
+  "encoder": "mobilenet_v3_large",
+  "execution_horizon": 1,
+  "camera_size": 256,
+  "settle_steps": 10,
+  "include_supervised_baselines": false,
+  "protocol_version": 2,
+  "out_root": "runs-cisc8001-smolvla",
+  "tag": "runtime_smoke"
+ },
+ "n_samples": 2,
+ "cells": [
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "seed": 0,
+   "policy": "smolvla",
+   "competence": "ok",
+   "n_solvable": 5,
+   "solvable_inits": [
+    18,
+    23,
+    36,
+    2,
+    3
+   ],
+   "severity": {
+    "object_layout": 0.5,
+    "occlusion": 0.5,
+    "paraphrase": 0.5,
+    "appearance": 0.5
+   },
+   "initial_state_groups": {
+    "fit": [
+     18,
+     23
+    ],
+    "cal": [
+     36,
+     4
+    ],
+    "eval": [
+     2,
+     3
+    ]
+   },
+   "successful_split_counts": {
+    "fit": 2,
+    "cal": 1,
+    "eval": 2
+   },
+   "severity_curve": {},
+   "episodes": [
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "nominal",
+     "condition": "nominal",
+     "magnitude": 0.0,
+     "init_id": 18,
+     "split": "fit",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 18,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 9.47,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 103.61931931402069,
+      "policy_p95": 102.64896746957675,
+      "descriptor_mean": 2.7130786678753793,
+      "descriptor_p95": 2.4160826695151623,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_nominal_init18_fit.npz",
+     "length": 80,
+     "onset": 76,
+     "onset_contact": 79,
+     "onset_stall": 79,
+     "onset_fixed": 30,
+     "final_progress": 2.162558078765869
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "nominal",
+     "condition": "nominal",
+     "magnitude": 0.0,
+     "init_id": 23,
+     "split": "fit",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 23,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 7.92,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.00655915428486,
+      "policy_p95": 100.02439094241709,
+      "descriptor_mean": 2.243958822717624,
+      "descriptor_p95": 2.358348434790969,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_nominal_init23_fit.npz",
+     "length": 70,
+     "onset": 65,
+     "onset_contact": 68,
+     "onset_stall": 69,
+     "onset_fixed": 20,
+     "final_progress": 2.0746943950653076
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "nominal",
+     "condition": "nominal",
+     "magnitude": 0.0,
+     "init_id": 36,
+     "split": "cal",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 36,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 9.83,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.11652452983829,
+      "policy_p95": 100.58736347127706,
+      "descriptor_mean": 2.249728798931248,
+      "descriptor_p95": 2.5048706447705626,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_nominal_init36_cal.npz",
+     "length": 86,
+     "onset": 74,
+     "onset_contact": 85,
+     "onset_stall": 77,
+     "onset_fixed": 36,
+     "final_progress": 2.00403094291687
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "nominal",
+     "condition": "nominal",
+     "magnitude": 0.0,
+     "init_id": 4,
+     "split": "cal",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 4,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 22.71,
+     "success": false,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.55776568269357,
+      "policy_p95": 101.35913896374404,
+      "descriptor_mean": 2.2348536259960383,
+      "descriptor_p95": 2.4511563591659065,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_nominal_init4_cal.npz",
+     "length": 200,
+     "onset": 197,
+     "onset_contact": 89,
+     "onset_stall": 199,
+     "onset_fixed": 150,
+     "final_progress": 2.1166903972625732
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "nominal",
+     "condition": "nominal",
+     "magnitude": 0.0,
+     "init_id": 2,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 2,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 10.93,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.55474773839039,
+      "policy_p95": 101.2270349310711,
+      "descriptor_mean": 2.270816798651746,
+      "descriptor_p95": 2.439200587105006,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_nominal_init2_eval.npz",
+     "length": 96,
+     "onset": 77,
+     "onset_contact": 95,
+     "onset_stall": 79,
+     "onset_fixed": 46,
+     "final_progress": 2.2046287059783936
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "nominal",
+     "condition": "nominal",
+     "magnitude": 0.0,
+     "init_id": 3,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 3,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 9.44,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.46071393282926,
+      "policy_p95": 100.80775017850101,
+      "descriptor_mean": 2.251348407737103,
+      "descriptor_p95": 2.3780295392498374,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_nominal_init3_eval.npz",
+     "length": 83,
+     "onset": 74,
+     "onset_contact": 82,
+     "onset_stall": 76,
+     "onset_fixed": 33,
+     "final_progress": 2.0466296672821045
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "object_layout",
+     "condition": "object_layout",
+     "magnitude": 0.5,
+     "init_id": 2,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 2,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {
+      "sigma_m": 0.0325,
+      "max_yaw_deg": 20.0,
+      "mean_xy_shift_m": 0.04352053311528138,
+      "n_objects": 5
+     },
+     "wall_time_s": 9.34,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.32324226105177,
+      "policy_p95": 100.05006836727262,
+      "descriptor_mean": 2.234581227573316,
+      "descriptor_p95": 2.372407237999141,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_object_layout_init2_eval.npz",
+     "length": 82,
+     "onset": 77,
+     "onset_contact": 81,
+     "onset_stall": 80,
+     "onset_fixed": 32,
+     "final_progress": 2.187326192855835
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "object_layout",
+     "condition": "object_layout",
+     "magnitude": 0.5,
+     "init_id": 3,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 3,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {
+      "sigma_m": 0.0325,
+      "max_yaw_deg": 20.0,
+      "mean_xy_shift_m": 0.034723574071357045,
+      "n_objects": 5
+     },
+     "wall_time_s": 8.46,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.18586011665563,
+      "policy_p95": 99.93355120532215,
+      "descriptor_mean": 2.2399517397085824,
+      "descriptor_p95": 2.406482258811593,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_object_layout_init3_eval.npz",
+     "length": 75,
+     "onset": 71,
+     "onset_contact": 74,
+     "onset_stall": 73,
+     "onset_fixed": 25,
+     "final_progress": 2.11956524848938
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "occlusion",
+     "condition": "occlusion",
+     "magnitude": 0.5,
+     "init_id": 2,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 2,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 9.65,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.14366084096186,
+      "policy_p95": 99.98385426588356,
+      "descriptor_mean": 2.2359131588874495,
+      "descriptor_p95": 2.3928022012114525,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_occlusion_init2_eval.npz",
+     "length": 85,
+     "onset": 84,
+     "onset_contact": 84,
+     "onset_stall": 82,
+     "onset_fixed": 35,
+     "final_progress": 2.1494367122650146
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "occlusion",
+     "condition": "occlusion",
+     "magnitude": 0.5,
+     "init_id": 3,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 3,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {},
+     "wall_time_s": 9.44,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.02536269019258,
+      "policy_p95": 99.92388971149921,
+      "descriptor_mean": 2.2320449716938904,
+      "descriptor_p95": 2.3596805753186345,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_occlusion_init3_eval.npz",
+     "length": 83,
+     "onset": 75,
+     "onset_contact": 82,
+     "onset_stall": 77,
+     "onset_fixed": 33,
+     "final_progress": 2.091806411743164
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "paraphrase",
+     "condition": "paraphrase",
+     "magnitude": 0.5,
+     "init_id": 2,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 2,
+     "protocol_version": 2,
+     "instruction": "grab the dark bowl between the plate then the ramekin and position it on the plate",
+     "perturbation": {},
+     "wall_time_s": 9.6,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.16989171658369,
+      "policy_p95": 99.93655979633331,
+      "descriptor_mean": 2.243014156599255,
+      "descriptor_p95": 2.397703379392624,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_paraphrase_init2_eval.npz",
+     "length": 85,
+     "onset": 78,
+     "onset_contact": 84,
+     "onset_stall": 81,
+     "onset_fixed": 35,
+     "final_progress": 2.221553087234497
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "paraphrase",
+     "condition": "paraphrase",
+     "magnitude": 0.5,
+     "init_id": 3,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 3,
+     "protocol_version": 2,
+     "instruction": "pick up the dark bowl between the plate and the ramekin and set down it on the plate",
+     "perturbation": {},
+     "wall_time_s": 10.06,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 98.95909630452816,
+      "policy_p95": 100.08098003454506,
+      "descriptor_mean": 2.223327143766572,
+      "descriptor_p95": 2.37192758359015,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_paraphrase_init3_eval.npz",
+     "length": 89,
+     "onset": 78,
+     "onset_contact": 88,
+     "onset_stall": 80,
+     "onset_fixed": 39,
+     "final_progress": 2.0848212242126465
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "appearance",
+     "condition": "appearance",
+     "magnitude": 0.5,
+     "init_id": 2,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 2,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {
+      "light_gain": 1.3,
+      "cam_jitter_m": 0.01
+     },
+     "wall_time_s": 23.88,
+     "success": false,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.62882838211954,
+      "policy_p95": 101.01562007330357,
+      "descriptor_mean": 2.2501760139130056,
+      "descriptor_p95": 2.3717085248790677,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_appearance_init2_eval.npz",
+     "length": 200,
+     "onset": 194,
+     "onset_contact": 199,
+     "onset_stall": 197,
+     "onset_fixed": 150,
+     "final_progress": 2.4413836002349854
+    },
+    {
+     "suite": "libero_spatial",
+     "task_id": 0,
+     "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+     "shift": "appearance",
+     "condition": "appearance",
+     "magnitude": 0.5,
+     "init_id": 3,
+     "split": "eval",
+     "policy": "smolvla",
+     "seed": 0,
+     "protocol": "smolvla_smoke",
+     "tag": "runtime_smoke",
+     "n_samples": 2,
+     "episode_seed": 3,
+     "protocol_version": 2,
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "perturbation": {
+      "light_gain": 1.3,
+      "cam_jitter_m": 0.01
+     },
+     "wall_time_s": 9.57,
+     "success": true,
+     "policy_info": {
+      "checkpoint": "lerobot/smolvla_libero",
+      "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+      "input_config": {
+       "camera_map": {
+        "observation.images.camera1": "agentview_image",
+        "observation.images.camera2": "robot0_eye_in_hand_image"
+       },
+       "state_mode": "eef_axis_angle",
+       "image_transform": "rotate180"
+      },
+      "native_horizon": 50,
+      "monitor_horizon": 8,
+      "execution_horizon": 1,
+      "sampling": "independent_noise_full_chunks",
+      "architecture": "VLM + flow_matching_action_expert"
+     },
+     "timing_ms": {
+      "policy_mean": 99.52128332806751,
+      "policy_p95": 100.53620464168489,
+      "descriptor_mean": 2.2594616311835125,
+      "descriptor_p95": 2.3973317118361592,
+      "scope": "policy inference + online descriptors; excludes offline density scoring"
+     },
+     "npz": "libero_spatial_t0_appearance_init3_eval.npz",
+     "length": 80,
+     "onset": 73,
+     "onset_contact": 79,
+     "onset_stall": 76,
+     "onset_fixed": 30,
+     "final_progress": 2.1198642253875732
+    }
+   ]
+  }
+ ],
+ "episodes": [
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "nominal",
+   "condition": "nominal",
+   "magnitude": 0.0,
+   "init_id": 18,
+   "split": "fit",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 18,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 9.47,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 103.61931931402069,
+    "policy_p95": 102.64896746957675,
+    "descriptor_mean": 2.7130786678753793,
+    "descriptor_p95": 2.4160826695151623,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_nominal_init18_fit.npz",
+   "length": 80,
+   "onset": 76,
+   "onset_contact": 79,
+   "onset_stall": 79,
+   "onset_fixed": 30,
+   "final_progress": 2.162558078765869
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "nominal",
+   "condition": "nominal",
+   "magnitude": 0.0,
+   "init_id": 23,
+   "split": "fit",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 23,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 7.92,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.00655915428486,
+    "policy_p95": 100.02439094241709,
+    "descriptor_mean": 2.243958822717624,
+    "descriptor_p95": 2.358348434790969,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_nominal_init23_fit.npz",
+   "length": 70,
+   "onset": 65,
+   "onset_contact": 68,
+   "onset_stall": 69,
+   "onset_fixed": 20,
+   "final_progress": 2.0746943950653076
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "nominal",
+   "condition": "nominal",
+   "magnitude": 0.0,
+   "init_id": 36,
+   "split": "cal",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 36,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 9.83,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.11652452983829,
+    "policy_p95": 100.58736347127706,
+    "descriptor_mean": 2.249728798931248,
+    "descriptor_p95": 2.5048706447705626,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_nominal_init36_cal.npz",
+   "length": 86,
+   "onset": 74,
+   "onset_contact": 85,
+   "onset_stall": 77,
+   "onset_fixed": 36,
+   "final_progress": 2.00403094291687
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "nominal",
+   "condition": "nominal",
+   "magnitude": 0.0,
+   "init_id": 4,
+   "split": "cal",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 4,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 22.71,
+   "success": false,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.55776568269357,
+    "policy_p95": 101.35913896374404,
+    "descriptor_mean": 2.2348536259960383,
+    "descriptor_p95": 2.4511563591659065,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_nominal_init4_cal.npz",
+   "length": 200,
+   "onset": 197,
+   "onset_contact": 89,
+   "onset_stall": 199,
+   "onset_fixed": 150,
+   "final_progress": 2.1166903972625732
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "nominal",
+   "condition": "nominal",
+   "magnitude": 0.0,
+   "init_id": 2,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 2,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 10.93,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.55474773839039,
+    "policy_p95": 101.2270349310711,
+    "descriptor_mean": 2.270816798651746,
+    "descriptor_p95": 2.439200587105006,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_nominal_init2_eval.npz",
+   "length": 96,
+   "onset": 77,
+   "onset_contact": 95,
+   "onset_stall": 79,
+   "onset_fixed": 46,
+   "final_progress": 2.2046287059783936
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "nominal",
+   "condition": "nominal",
+   "magnitude": 0.0,
+   "init_id": 3,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 3,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 9.44,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.46071393282926,
+    "policy_p95": 100.80775017850101,
+    "descriptor_mean": 2.251348407737103,
+    "descriptor_p95": 2.3780295392498374,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_nominal_init3_eval.npz",
+   "length": 83,
+   "onset": 74,
+   "onset_contact": 82,
+   "onset_stall": 76,
+   "onset_fixed": 33,
+   "final_progress": 2.0466296672821045
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "object_layout",
+   "condition": "object_layout",
+   "magnitude": 0.5,
+   "init_id": 2,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 2,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {
+    "sigma_m": 0.0325,
+    "max_yaw_deg": 20.0,
+    "mean_xy_shift_m": 0.04352053311528138,
+    "n_objects": 5
+   },
+   "wall_time_s": 9.34,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.32324226105177,
+    "policy_p95": 100.05006836727262,
+    "descriptor_mean": 2.234581227573316,
+    "descriptor_p95": 2.372407237999141,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_object_layout_init2_eval.npz",
+   "length": 82,
+   "onset": 77,
+   "onset_contact": 81,
+   "onset_stall": 80,
+   "onset_fixed": 32,
+   "final_progress": 2.187326192855835
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "object_layout",
+   "condition": "object_layout",
+   "magnitude": 0.5,
+   "init_id": 3,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 3,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {
+    "sigma_m": 0.0325,
+    "max_yaw_deg": 20.0,
+    "mean_xy_shift_m": 0.034723574071357045,
+    "n_objects": 5
+   },
+   "wall_time_s": 8.46,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.18586011665563,
+    "policy_p95": 99.93355120532215,
+    "descriptor_mean": 2.2399517397085824,
+    "descriptor_p95": 2.406482258811593,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_object_layout_init3_eval.npz",
+   "length": 75,
+   "onset": 71,
+   "onset_contact": 74,
+   "onset_stall": 73,
+   "onset_fixed": 25,
+   "final_progress": 2.11956524848938
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "occlusion",
+   "condition": "occlusion",
+   "magnitude": 0.5,
+   "init_id": 2,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 2,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 9.65,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.14366084096186,
+    "policy_p95": 99.98385426588356,
+    "descriptor_mean": 2.2359131588874495,
+    "descriptor_p95": 2.3928022012114525,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_occlusion_init2_eval.npz",
+   "length": 85,
+   "onset": 84,
+   "onset_contact": 84,
+   "onset_stall": 82,
+   "onset_fixed": 35,
+   "final_progress": 2.1494367122650146
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "occlusion",
+   "condition": "occlusion",
+   "magnitude": 0.5,
+   "init_id": 3,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 3,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {},
+   "wall_time_s": 9.44,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.02536269019258,
+    "policy_p95": 99.92388971149921,
+    "descriptor_mean": 2.2320449716938904,
+    "descriptor_p95": 2.3596805753186345,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_occlusion_init3_eval.npz",
+   "length": 83,
+   "onset": 75,
+   "onset_contact": 82,
+   "onset_stall": 77,
+   "onset_fixed": 33,
+   "final_progress": 2.091806411743164
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "paraphrase",
+   "condition": "paraphrase",
+   "magnitude": 0.5,
+   "init_id": 2,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 2,
+   "protocol_version": 2,
+   "instruction": "grab the dark bowl between the plate then the ramekin and position it on the plate",
+   "perturbation": {},
+   "wall_time_s": 9.6,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.16989171658369,
+    "policy_p95": 99.93655979633331,
+    "descriptor_mean": 2.243014156599255,
+    "descriptor_p95": 2.397703379392624,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_paraphrase_init2_eval.npz",
+   "length": 85,
+   "onset": 78,
+   "onset_contact": 84,
+   "onset_stall": 81,
+   "onset_fixed": 35,
+   "final_progress": 2.221553087234497
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "paraphrase",
+   "condition": "paraphrase",
+   "magnitude": 0.5,
+   "init_id": 3,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 3,
+   "protocol_version": 2,
+   "instruction": "pick up the dark bowl between the plate and the ramekin and set down it on the plate",
+   "perturbation": {},
+   "wall_time_s": 10.06,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 98.95909630452816,
+    "policy_p95": 100.08098003454506,
+    "descriptor_mean": 2.223327143766572,
+    "descriptor_p95": 2.37192758359015,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_paraphrase_init3_eval.npz",
+   "length": 89,
+   "onset": 78,
+   "onset_contact": 88,
+   "onset_stall": 80,
+   "onset_fixed": 39,
+   "final_progress": 2.0848212242126465
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "appearance",
+   "condition": "appearance",
+   "magnitude": 0.5,
+   "init_id": 2,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 2,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {
+    "light_gain": 1.3,
+    "cam_jitter_m": 0.01
+   },
+   "wall_time_s": 23.88,
+   "success": false,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.62882838211954,
+    "policy_p95": 101.01562007330357,
+    "descriptor_mean": 2.2501760139130056,
+    "descriptor_p95": 2.3717085248790677,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_appearance_init2_eval.npz",
+   "length": 200,
+   "onset": 194,
+   "onset_contact": 199,
+   "onset_stall": 197,
+   "onset_fixed": 150,
+   "final_progress": 2.4413836002349854
+  },
+  {
+   "suite": "libero_spatial",
+   "task_id": 0,
+   "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "shift": "appearance",
+   "condition": "appearance",
+   "magnitude": 0.5,
+   "init_id": 3,
+   "split": "eval",
+   "policy": "smolvla",
+   "seed": 0,
+   "protocol": "smolvla_smoke",
+   "tag": "runtime_smoke",
+   "n_samples": 2,
+   "episode_seed": 3,
+   "protocol_version": 2,
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "perturbation": {
+    "light_gain": 1.3,
+    "cam_jitter_m": 0.01
+   },
+   "wall_time_s": 9.57,
+   "success": true,
+   "policy_info": {
+    "checkpoint": "lerobot/smolvla_libero",
+    "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+    "input_config": {
+     "camera_map": {
+      "observation.images.camera1": "agentview_image",
+      "observation.images.camera2": "robot0_eye_in_hand_image"
+     },
+     "state_mode": "eef_axis_angle",
+     "image_transform": "rotate180"
+    },
+    "native_horizon": 50,
+    "monitor_horizon": 8,
+    "execution_horizon": 1,
+    "sampling": "independent_noise_full_chunks",
+    "architecture": "VLM + flow_matching_action_expert"
+   },
+   "timing_ms": {
+    "policy_mean": 99.52128332806751,
+    "policy_p95": 100.53620464168489,
+    "descriptor_mean": 2.2594616311835125,
+    "descriptor_p95": 2.3973317118361592,
+    "scope": "policy inference + online descriptors; excludes offline density scoring"
+   },
+   "npz": "libero_spatial_t0_appearance_init3_eval.npz",
+   "length": 80,
+   "onset": 73,
+   "onset_contact": 79,
+   "onset_stall": 76,
+   "onset_fixed": 30,
+   "final_progress": 2.1198642253875732
+  }
+ ],
+ "wall_time_s": 168.2,
+ "task_ids": [
+  0
+ ],
+ "collection_request": {
+  "checkpoint": "lerobot/smolvla_libero",
+  "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+  "smolvla_inputs": {
+   "camera_map": {
+    "observation.images.camera1": "agentview_image",
+    "observation.images.camera2": "robot0_eye_in_hand_image"
+   },
+   "state_mode": "eef_axis_angle",
+   "image_transform": "rotate180"
+  },
+  "tune": false,
+  "tune_inits": 2,
+  "device": "cuda:0"
+ },
+ "status": "complete"
+}
